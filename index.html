@@ -1,0 +1,2403 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diyar Nzar | ISE Student & IT Specialist</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Diyar Nzar - 3rd Year Information Systems Engineering Student & IT Specialist from Soran, Kurdistan. Skilled in Java, Kali Linux, Networking, and IT Support with 2+ years of professional experience.">
+    <meta name="keywords"
+        content="Diyar Nzar, ISE Student, IT Support Soran, Java Developer, Kurdistan Tech, Information Systems Engineering, Kali Linux, Networking, IT Specialist, Portfolio, Web Developer">
+    <meta name="author" content="Diyar Nzar">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Diyar Nzar | ISE Student & IT Specialist">
+    <meta property="og:description"
+        content="3rd Year Information Systems Engineering Student & IT Specialist from Kurdistan. Explore my projects and skills.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="./profile.jpg">
+    <meta property="og:url" content="https://diyarnzar.tech">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@0.344.0"></script>
+
+    <!-- QR Code Library -->
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                        'mono': ['JetBrains Mono', 'monospace'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Smooth Theme Transitions */
+        body {
+            transition: background-color 500ms ease, color 500ms ease;
+        }
+
+        /* Light Mode Styles */
+        body.light {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+        }
+
+        body.light .glass {
+            background: rgba(255, 255, 255, 0.7);
+            border: 1px solid rgba(0, 0, 0, 0.08);
+        }
+
+        body.light .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            border: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        body.light .glass-strong {
+            background: rgba(255, 255, 255, 0.85);
+            border: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        /* Light Mode Text Colors */
+        body.light {
+            color: #334155;
+        }
+
+        body.light .text-slate-300,
+        body.light .nav-link {
+            color: #475569;
+        }
+
+        body.light .text-slate-400 {
+            color: #64748b;
+        }
+
+        body.light .text-slate-500 {
+            color: #94a3b8;
+        }
+
+        body.light .text-white,
+        body.light h1,
+        body.light h2,
+        body.light h3,
+        body.light h4 {
+            color: #0f172a;
+        }
+
+        /* Light Mode Blobs */
+        body.light .blob {
+            opacity: 0.3;
+        }
+
+        /* Light Mode Terminal - Keep Dark */
+        body.light .terminal {
+            background: rgba(15, 23, 42, 0.95);
+        }
+
+        body.light .terminal .text-slate-300,
+        body.light .terminal .text-slate-400,
+        body.light .terminal .text-white {
+            color: inherit;
+        }
+
+        /* Light Mode Cards Inner Elements */
+        body.light .bg-slate-800\/50,
+        body.light .bg-slate-800\/40 {
+            background: rgba(241, 245, 249, 0.8);
+        }
+
+        body.light .bg-slate-900\/80 {
+            background: rgba(15, 23, 42, 0.9);
+        }
+
+        /* Light Mode Scrollbar */
+        body.light::-webkit-scrollbar-track {
+            background: #e2e8f0;
+        }
+
+        /* Gradient Text */
+        .gradient-text {
+            background: linear-gradient(135deg, #22d3ee 0%, #3b82f6 50%, #8b5cf6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .gradient-text-cyan {
+            background: linear-gradient(135deg, #22d3ee 0%, #06b6d4 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Glassmorphism */
+        .glass {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-card {
+            background: rgba(30, 41, 59, 0.4);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .glass-strong {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Glow Effects */
+        .glow-cyan {
+            box-shadow: 0 0 60px rgba(6, 182, 212, 0.3), 0 0 100px rgba(6, 182, 212, 0.1);
+        }
+
+        .hover-glow {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .hover-glow:hover {
+            box-shadow: 0 0 40px rgba(6, 182, 212, 0.2), 0 20px 40px rgba(0, 0, 0, 0.3);
+            transform: translateY(-4px);
+            border-color: rgba(6, 182, 212, 0.3);
+        }
+
+        /* Animated Background Blobs */
+        .blob {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.6;
+            animation: blob-float 8s ease-in-out infinite;
+        }
+
+        .blob-1 {
+            width: 600px;
+            height: 600px;
+            background: linear-gradient(135deg, rgba(6, 182, 212, 0.4), rgba(59, 130, 246, 0.3));
+            top: -200px;
+            left: -200px;
+            animation-delay: 0s;
+        }
+
+        .blob-2 {
+            width: 500px;
+            height: 500px;
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.3), rgba(139, 92, 246, 0.2));
+            bottom: -150px;
+            right: -150px;
+            animation-delay: 2s;
+        }
+
+        .blob-3 {
+            width: 400px;
+            height: 400px;
+            background: linear-gradient(135deg, rgba(6, 182, 212, 0.2), rgba(34, 211, 238, 0.2));
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            animation-delay: 4s;
+        }
+
+        @keyframes blob-float {
+
+            0%,
+            100% {
+                transform: translate(0, 0) scale(1);
+            }
+
+            33% {
+                transform: translate(30px, -30px) scale(1.05);
+            }
+
+            66% {
+                transform: translate(-20px, 20px) scale(0.95);
+            }
+        }
+
+        /* Terminal Effect */
+        .terminal {
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        .cursor {
+            display: inline-block;
+            width: 10px;
+            height: 20px;
+            background: #22d3ee;
+            margin-left: 2px;
+            animation: blink 1s step-end infinite;
+        }
+
+        @keyframes blink {
+
+            0%,
+            50% {
+                opacity: 1;
+            }
+
+            51%,
+            100% {
+                opacity: 0;
+            }
+        }
+
+        .typing-text {
+            overflow: hidden;
+            white-space: nowrap;
+            animation: typing 3s steps(50) 1s forwards;
+            width: 0;
+        }
+
+        @keyframes typing {
+            from {
+                width: 0;
+            }
+
+            to {
+                width: 100%;
+            }
+        }
+
+        /* Scroll Animations */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Bento Grid */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 1.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .bento-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(to bottom, #06b6d4, #3b82f6);
+            border-radius: 3px;
+        }
+
+        /* Navigation Active State */
+        .nav-link {
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #22d3ee, #3b82f6);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        /* Status Pulse */
+        .status-pulse {
+            animation: pulse-ring 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+
+        @keyframes pulse-ring {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.5;
+            }
+        }
+
+        /* Hero Role Typing Animation */
+        .hero-role {
+            transition: opacity 0.3s ease-in-out;
+            display: inline-block;
+            min-width: 180px;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-slate-300 antialiased overflow-x-hidden">
+
+    <!-- Animated Background -->
+    <div class="fixed inset-0 overflow-hidden pointer-events-none">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glass">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <a href="#home" class="text-xl font-bold gradient-text">Diyar Nzar</a>
+
+                <!-- Desktop Nav -->
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#home"
+                        class="nav-link text-sm font-medium text-slate-300 hover:text-cyan-400 transition-colors">Home</a>
+                    <a href="#about"
+                        class="nav-link text-sm font-medium text-slate-300 hover:text-cyan-400 transition-colors">About</a>
+                    <a href="#skills"
+                        class="nav-link text-sm font-medium text-slate-300 hover:text-cyan-400 transition-colors">Skills</a>
+                    <a href="#projects"
+                        class="nav-link text-sm font-medium text-slate-300 hover:text-cyan-400 transition-colors">Projects</a>
+                    <a href="#qr-tool"
+                        class="nav-link text-sm font-medium text-slate-300 hover:text-cyan-400 transition-colors">QR
+                        Tool</a>
+
+                    <!-- Theme Toggle Button -->
+                    <button id="theme-toggle"
+                        class="p-2.5 glass-card rounded-xl hover:bg-slate-800/60 transition-all group"
+                        aria-label="Toggle dark/light mode" title="Toggle theme">
+                        <i data-lucide="sun"
+                            class="w-5 h-5 text-slate-300 group-hover:text-yellow-400 transition-colors hidden"
+                            id="sun-icon"></i>
+                        <i data-lucide="moon" class="w-5 h-5 text-slate-300 group-hover:text-cyan-400 transition-colors"
+                            id="moon-icon"></i>
+                    </button>
+
+                    <a href="#contact"
+                        class="px-5 py-2.5 bg-gradient-to-r from-cyan-500 to-blue-500 hover:from-cyan-400 hover:to-blue-400 text-white font-semibold rounded-xl transition-all hover:shadow-lg hover:shadow-cyan-500/25">Contact</a>
+                </div>
+
+                <!-- Theme Toggle & Mobile Menu Button -->
+                <div class="flex md:hidden items-center gap-2">
+                    <button id="theme-toggle-mobile"
+                        class="p-2.5 glass-card rounded-xl hover:bg-slate-800/60 transition-all group"
+                        aria-label="Toggle dark/light mode" title="Toggle theme">
+                        <i data-lucide="sun"
+                            class="w-5 h-5 text-slate-300 group-hover:text-yellow-400 transition-colors hidden"
+                            id="sun-icon-mobile"></i>
+                        <i data-lucide="moon" class="w-5 h-5 text-slate-300 group-hover:text-cyan-400 transition-colors"
+                            id="moon-icon-mobile"></i>
+                    </button>
+                    <button id="mobile-btn" class="text-slate-300 hover:text-cyan-400 transition-colors"
+                        aria-label="Open mobile menu">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden glass-strong border-t border-slate-800/50">
+            <div class="px-4 py-4 space-y-3">
+                <a href="#home"
+                    class="block text-sm font-medium text-slate-300 hover:text-cyan-400 transition-colors py-2">Home</a>
+                <a href="#about"
+                    class="block text-sm font-medium text-slate-300 hover:text-cyan-400 transition-colors py-2">About</a>
+                <a href="#skills"
+                    class="block text-sm font-medium text-slate-300 hover:text-cyan-400 transition-colors py-2">Skills</a>
+                <a href="#projects"
+                    class="block text-sm font-medium text-slate-300 hover:text-cyan-400 transition-colors py-2">Projects</a>
+                <a href="#qr-tool"
+                    class="block text-sm font-medium text-slate-300 hover:text-cyan-400 transition-colors py-2">QR
+                    Tool</a>
+                <a href="#contact" class="block text-sm font-medium text-cyan-400 py-2">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="min-h-screen flex items-center justify-center relative pt-16">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10">
+                <!-- Responsive Flexbox Container: Column on mobile, Row on desktop -->
+                <div class="fade-up flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-16">
+
+                    <!-- Text Content (Left side on desktop) -->
+                    <div class="text-center lg:text-left flex-1 order-2 lg:order-1">
+                        <!-- Status Badge -->
+                        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card mb-8">
+                            <span class="w-2.5 h-2.5 bg-emerald-400 rounded-full status-pulse"></span>
+                            <span class="text-sm text-slate-400">Open to Opportunities</span>
+                        </div>
+
+                        <!-- Main Heading -->
+                        <h1
+                            class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black text-white mb-6 tracking-tight">
+                            <span class="block">Hi, I'm</span>
+                            <span class="gradient-text">Diyar Nzar</span>
+                        </h1>
+
+                        <!-- Headline -->
+                        <p
+                            class="text-lg sm:text-xl md:text-2xl text-slate-400 mb-4 max-w-3xl mx-auto lg:mx-0 font-medium">
+                            3rd Year <span class="text-cyan-400">Information Systems Engineering</span>
+                            <br class="hidden sm:block">
+                            <span class="text-blue-400">&</span> <span
+                                class="hero-role text-white font-semibold">Student</span>
+                        </p>
+
+                        <!-- Location -->
+                        <p
+                            class="text-base text-slate-500 mb-10 flex items-center justify-center lg:justify-start gap-2">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-cyan-400"></i>
+                            <span>Soran, Hawler, Kurdistan</span>
+                        </p>
+
+                        <!-- CTA Buttons -->
+                        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                            <a href="#projects"
+                                class="group px-8 py-4 bg-gradient-to-r from-cyan-500 to-blue-500 hover:from-cyan-400 hover:to-blue-400 text-white font-bold rounded-2xl transition-all hover:shadow-xl hover:shadow-cyan-500/30 flex items-center gap-3">
+                                <span>View My Work</span>
+                                <i data-lucide="arrow-right"
+                                    class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                            </a>
+                            <a href="./Diyar_Nzar_CV.html" target="_blank"
+                                class="group px-8 py-4 bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-400 hover:to-cyan-400 text-white font-bold rounded-2xl transition-all hover:shadow-xl hover:shadow-emerald-500/30 flex items-center gap-3">
+                                <i data-lucide="file-down"
+                                    class="w-5 h-5 group-hover:-translate-y-0.5 transition-transform"></i>
+                                <span>Download CV</span>
+                            </a>
+                            <a href="#contact"
+                                class="group px-8 py-4 glass-card hover:bg-slate-800/60 text-white font-semibold rounded-2xl transition-all flex items-center gap-3 hover-glow">
+                                <i data-lucide="send" class="w-5 h-5 text-cyan-400"></i>
+                                <span>Get In Touch</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Profile Image (Right side on desktop, Top on mobile) -->
+                    <div class="order-1 lg:order-2 flex-shrink-0">
+                        <!-- Glowing Gradient Border Container -->
+                        <div class="relative group">
+                            <!-- Outer Glow Effect -->
+                            <div
+                                class="absolute -inset-1 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-full blur-md opacity-75 group-hover:opacity-100 transition-opacity duration-300 animate-pulse">
+                            </div>
+
+                            <!-- Gradient Border Ring -->
+                            <div
+                                class="relative p-1 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-full shadow-[0_0_20px_rgba(6,182,212,0.5)]">
+                                <!-- Image Container -->
+                                <div class="w-48 h-48 lg:w-64 lg:h-64 rounded-full overflow-hidden bg-slate-900">
+                                    <img src="./profile.jpg" alt="Diyar Nzar - ISE Student & IT Specialist"
+                                        loading="lazy" decoding="async"
+                                        class="w-full h-full object-cover rounded-full hover:scale-105 transition-transform duration-300">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Scroll Indicator -->
+                <div class="absolute bottom-8 left-1/2 -translate-x-1/2">
+                    <a href="#about"
+                        class="flex flex-col items-center gap-2 text-slate-500 hover:text-cyan-400 transition-colors">
+                        <span class="text-xs font-medium tracking-wider uppercase">Scroll</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 animate-bounce"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section with Terminal -->
+        <section id="about" class="py-24 relative">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="fade-up">
+                    <!-- Section Header -->
+                    <div class="text-center mb-16">
+                        <p class="text-cyan-400 font-semibold mb-3 tracking-wider uppercase text-sm">About Me</p>
+                        <h2 class="text-4xl sm:text-5xl font-bold gradient-text">Who Am I?</h2>
+                    </div>
+
+                    <div class="grid lg:grid-cols-2 gap-12 items-center">
+                        <!-- Terminal Box -->
+                        <div class="glass-card rounded-2xl overflow-hidden hover-glow">
+                            <!-- Terminal Header -->
+                            <div class="flex items-center gap-2 px-4 py-3 bg-slate-900/80 border-b border-slate-700/50">
+                                <div class="flex gap-2">
+                                    <span class="w-3 h-3 rounded-full bg-red-500"></span>
+                                    <span class="w-3 h-3 rounded-full bg-yellow-500"></span>
+                                    <span class="w-3 h-3 rounded-full bg-green-500"></span>
+                                </div>
+                                <span class="text-slate-500 text-sm font-mono ml-2">diyar@nzar:~</span>
+                            </div>
+
+                            <!-- Terminal Body -->
+                            <div class="p-6 terminal text-sm sm:text-base">
+                                <div class="mb-4">
+                                    <span class="text-emerald-400">diyar</span><span
+                                        class="text-slate-500">@</span><span class="text-cyan-400">nzar</span><span
+                                        class="text-slate-500">:~$</span>
+                                    <span class="text-slate-300 ml-2">whoami</span>
+                                </div>
+                                <div class="text-slate-400 mb-4 pl-4 border-l-2 border-cyan-500/30">
+                                    → Student<br>
+                                    → IT Specialist<br>
+                                    → Developer
+                                </div>
+
+                                <div class="mb-4">
+                                    <span class="text-emerald-400">diyar</span><span
+                                        class="text-slate-500">@</span><span class="text-cyan-400">nzar</span><span
+                                        class="text-slate-500">:~$</span>
+                                    <span class="text-slate-300 ml-2">cat expertise.txt</span>
+                                </div>
+                                <div class="text-slate-400 mb-4 pl-4 border-l-2 border-blue-500/30">
+                                    <span class="text-cyan-400">✓</span> IT Support & Troubleshooting<br>
+                                    <span class="text-cyan-400">✓</span> Java Development (OOP)<br>
+                                    <span class="text-cyan-400">✓</span> Kali Linux Enthusiast<br>
+                                    <span class="text-cyan-400">✓</span> Network Administration Basics
+                                </div>
+
+                                <div class="flex items-center">
+                                    <span class="text-emerald-400">diyar</span><span
+                                        class="text-slate-500">@</span><span class="text-cyan-400">nzar</span><span
+                                        class="text-slate-500">:~$</span>
+                                    <span class="cursor"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- About Content -->
+                        <div class="space-y-6">
+                            <div class="glass-card rounded-2xl p-6 hover-glow">
+                                <div class="flex items-center gap-4 mb-4">
+                                    <div class="p-3 bg-gradient-to-br from-cyan-500/20 to-blue-500/20 rounded-xl">
+                                        <i data-lucide="graduation-cap" class="w-6 h-6 text-cyan-400"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-lg font-bold text-white">Education</h3>
+                                        <p class="text-slate-400 text-sm">Currently Studying</p>
+                                    </div>
+                                </div>
+                                <p class="text-slate-300">
+                                    3rd Year <span class="text-cyan-400 font-medium">Information Systems
+                                        Engineering</span>
+                                    student at
+                                    <span class="text-blue-400 font-medium">Erbil Technical Engineering College</span>.
+                                    Focused on building practical skills in software development and IT infrastructure.
+                                </p>
+                            </div>
+
+                            <div class="glass-card rounded-2xl p-6 hover-glow">
+                                <div class="flex items-center gap-4 mb-4">
+                                    <div class="p-3 bg-gradient-to-br from-emerald-500/20 to-cyan-500/20 rounded-xl">
+                                        <i data-lucide="target" class="w-6 h-6 text-emerald-400"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-lg font-bold text-white">My Mission</h3>
+                                        <p class="text-slate-400 text-sm">What Drives Me</p>
+                                    </div>
+                                </div>
+                                <p class="text-slate-300">
+                                    Bridging the gap between <span class="text-emerald-400 font-medium">theory and
+                                        practice</span>.
+                                    I believe in learning by doing, constantly exploring new technologies,
+                                    and solving real-world problems through code.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bento Grid Skills Section -->
+        <section id="skills" class="py-24 relative">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="fade-up">
+                    <!-- Section Header -->
+                    <div class="text-center mb-16">
+                        <p class="text-cyan-400 font-semibold mb-3 tracking-wider uppercase text-sm">Experience & Skills
+                        </p>
+                        <h2 style="line-height: 1.5;" class="text-4xl sm:text-5xl font-bold gradient-text">What I Bring
+                        </h2>
+                    </div>
+
+                    <!-- Bento Grid -->
+                    <div class="bento-grid">
+
+                        <!-- Experience Card - Large -->
+                        <div class="col-span-12 md:col-span-7 glass-card rounded-3xl p-8 hover-glow">
+                            <div class="flex items-start justify-between mb-6 flex-wrap gap-4">
+                                <div class="flex items-center gap-4">
+                                    <div class="p-4 bg-gradient-to-br from-orange-500/20 to-red-500/20 rounded-2xl">
+                                        <i data-lucide="briefcase" class="w-8 h-8 text-orange-400"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-2xl font-bold text-white">IT Support Specialist</h3>
+                                        <p class="text-slate-400">2 Years Experience</p>
+                                    </div>
+                                </div>
+                                <span
+                                    class="px-3 py-1 bg-emerald-500/20 text-emerald-400 text-sm font-medium rounded-full">
+                                    2022 - Present
+                                </span>
+                            </div>
+
+                            <div class="grid sm:grid-cols-3 gap-4">
+                                <div class="p-4 bg-slate-800/50 rounded-xl">
+                                    <i data-lucide="monitor" class="w-6 h-6 text-cyan-400 mb-3"></i>
+                                    <h4 class="text-white font-semibold mb-1">Troubleshooting</h4>
+                                    <p class="text-slate-400 text-sm">Hardware & Software diagnostics</p>
+                                </div>
+                                <div class="p-4 bg-slate-800/50 rounded-xl">
+                                    <i data-lucide="network" class="w-6 h-6 text-blue-400 mb-3"></i>
+                                    <h4 class="text-white font-semibold mb-1">Networking</h4>
+                                    <p class="text-slate-400 text-sm">LAN/WAN configuration</p>
+                                </div>
+                                <div class="p-4 bg-slate-800/50 rounded-xl">
+                                    <i data-lucide="users" class="w-6 h-6 text-purple-400 mb-3"></i>
+                                    <h4 class="text-white font-semibold mb-1">User Support</h4>
+                                    <p class="text-slate-400 text-sm">Technical assistance & training</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Stats Card -->
+                        <div
+                            class="col-span-12 md:col-span-5 glass-card rounded-3xl p-8 hover-glow flex flex-col justify-center">
+                            <div class="grid grid-cols-2 gap-6">
+                                <div class="text-center">
+                                    <div class="text-4xl font-black gradient-text mb-1">2+</div>
+                                    <p class="text-slate-400 text-sm">Years Exp.</p>
+                                </div>
+                                <div class="text-center">
+                                    <div class="text-4xl font-black gradient-text mb-1">100+</div>
+                                    <p class="text-slate-400 text-sm">Issues Fixed</p>
+                                </div>
+                                <div class="text-center">
+                                    <div class="text-4xl font-black gradient-text mb-1">5+</div>
+                                    <p class="text-slate-400 text-sm">Projects</p>
+                                </div>
+                                <div class="text-center">
+                                    <div class="text-4xl font-black gradient-text mb-1">24/7</div>
+                                    <p class="text-slate-400 text-sm">Support</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Skills Card -->
+                        <div class="col-span-12 md:col-span-6 glass-card rounded-3xl p-8 hover-glow">
+                            <div class="flex items-center gap-4 mb-6">
+                                <div class="p-3 bg-gradient-to-br from-cyan-500/20 to-blue-500/20 rounded-xl">
+                                    <i data-lucide="code-2" class="w-6 h-6 text-cyan-400"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-white">Technical Skills</h3>
+                            </div>
+
+                            <div class="space-y-4">
+                                <!-- Java -->
+                                <div class="flex items-center justify-between p-3 bg-slate-800/40 rounded-xl">
+                                    <div class="flex items-center gap-3">
+                                        <span class="text-2xl">☕</span>
+                                        <div>
+                                            <p class="text-white font-medium">Java</p>
+                                            <p class="text-slate-500 text-xs">OOP, Logic, Data Structures</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex gap-1">
+                                        <span class="w-2 h-2 bg-cyan-400 rounded-full"></span>
+                                        <span class="w-2 h-2 bg-cyan-400 rounded-full"></span>
+                                        <span class="w-2 h-2 bg-cyan-400 rounded-full"></span>
+                                        <span class="w-2 h-2 bg-cyan-400/30 rounded-full"></span>
+                                    </div>
+                                </div>
+
+                                <!-- Kali Linux -->
+                                <div class="flex items-center justify-between p-3 bg-slate-800/40 rounded-xl">
+                                    <div class="flex items-center gap-3">
+                                        <i data-lucide="shield" class="w-6 h-6 text-red-400"></i>
+                                        <div>
+                                            <p class="text-white font-medium">Kali Linux</p>
+                                            <p class="text-slate-500 text-xs">Security Tools, Pen Testing</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex gap-1">
+                                        <span class="w-2 h-2 bg-cyan-400 rounded-full"></span>
+                                        <span class="w-2 h-2 bg-cyan-400 rounded-full"></span>
+                                        <span class="w-2 h-2 bg-cyan-400/30 rounded-full"></span>
+                                        <span class="w-2 h-2 bg-cyan-400/30 rounded-full"></span>
+                                    </div>
+                                </div>
+
+                                <!-- Networking -->
+                                <div class="flex items-center justify-between p-3 bg-slate-800/40 rounded-xl">
+                                    <div class="flex items-center gap-3">
+                                        <i data-lucide="wifi" class="w-6 h-6 text-green-400"></i>
+                                        <div>
+                                            <p class="text-white font-medium">Networking</p>
+                                            <p class="text-slate-500 text-xs">TCP/IP, LAN/WAN, Config</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex gap-1">
+                                        <span class="w-2 h-2 bg-cyan-400 rounded-full"></span>
+                                        <span class="w-2 h-2 bg-cyan-400 rounded-full"></span>
+                                        <span class="w-2 h-2 bg-cyan-400/30 rounded-full"></span>
+                                        <span class="w-2 h-2 bg-cyan-400/30 rounded-full"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tools Card -->
+                        <div class="col-span-12 md:col-span-6 glass-card rounded-3xl p-8 hover-glow">
+                            <div class="flex items-center gap-4 mb-6">
+                                <div class="p-3 bg-gradient-to-br from-purple-500/20 to-pink-500/20 rounded-xl">
+                                    <i data-lucide="wrench" class="w-6 h-6 text-purple-400"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-white">Tools & Technologies</h3>
+                            </div>
+
+                            <div class="flex flex-wrap gap-3">
+                                <div
+                                    class="flex items-center gap-2 px-4 py-2.5 bg-slate-800/50 rounded-xl hover:bg-slate-700/50 transition-colors">
+                                    <i data-lucide="code" class="w-4 h-4 text-blue-400"></i>
+                                    <span class="text-slate-300 text-sm font-medium">VS Code</span>
+                                </div>
+                                <div
+                                    class="flex items-center gap-2 px-4 py-2.5 bg-slate-800/50 rounded-xl hover:bg-slate-700/50 transition-colors">
+                                    <i data-lucide="git-branch" class="w-4 h-4 text-orange-400"></i>
+                                    <span class="text-slate-300 text-sm font-medium">Git</span>
+                                </div>
+                                <div
+                                    class="flex items-center gap-2 px-4 py-2.5 bg-slate-800/50 rounded-xl hover:bg-slate-700/50 transition-colors">
+                                    <span class="text-purple-400 font-bold text-sm">☀</span>
+                                    <span class="text-slate-300 text-sm font-medium">Eclipse IDE</span>
+                                </div>
+                                <div
+                                    class="flex items-center gap-2 px-4 py-2.5 bg-slate-800/50 rounded-xl hover:bg-slate-700/50 transition-colors">
+                                    <i data-lucide="terminal" class="w-4 h-4 text-green-400"></i>
+                                    <span class="text-slate-300 text-sm font-medium">Terminal</span>
+                                </div>
+                                <div
+                                    class="flex items-center gap-2 px-4 py-2.5 bg-slate-800/50 rounded-xl hover:bg-slate-700/50 transition-colors">
+                                    <i data-lucide="hard-drive" class="w-4 h-4 text-cyan-400"></i>
+                                    <span class="text-slate-300 text-sm font-medium">Windows</span>
+                                </div>
+                                <div
+                                    class="flex items-center gap-2 px-4 py-2.5 bg-slate-800/50 rounded-xl hover:bg-slate-700/50 transition-colors">
+                                    <i data-lucide="shield" class="w-4 h-4 text-red-400"></i>
+                                    <span class="text-slate-300 text-sm font-medium">Kali Linux</span>
+                                </div>
+                                <div
+                                    class="flex items-center gap-2 px-4 py-2.5 bg-slate-800/50 rounded-xl hover:bg-slate-700/50 transition-colors">
+                                    <i data-lucide="database" class="w-4 h-4 text-yellow-400"></i>
+                                    <span class="text-slate-300 text-sm font-medium">Databases</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Timeline Section -->
+        <section id="timeline" class="py-24 relative">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="fade-up">
+                    <!-- Section Header -->
+                    <div class="text-center mb-16">
+                        <p class="text-cyan-400 font-semibold mb-3 tracking-wider uppercase text-sm">Journey</p>
+                        <h2 class="text-4xl sm:text-5xl font-bold gradient-text">My Timeline</h2>
+                    </div>
+
+                    <!-- Timeline -->
+                    <div class="relative">
+                        <!-- Vertical Timeline Line -->
+                        <div
+                            class="absolute left-4 md:left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-cyan-500/50 via-blue-500/30 to-violet-500/50 md:-translate-x-px">
+                        </div>
+
+                        <!-- Timeline Entry 1: 2022 -->
+                        <div class="relative flex flex-col md:flex-row md:justify-between mb-12 group">
+                            <div class="md:w-5/12 md:text-right md:pr-12 pl-12 md:pl-0">
+                                <div class="glass-card rounded-2xl p-6 hover-glow">
+                                    <span
+                                        class="inline-block px-3 py-1 bg-orange-500/20 text-orange-400 text-xs font-bold rounded-full mb-3">2022</span>
+                                    <h3 class="text-lg font-bold text-white mb-2">Started IT Support</h3>
+                                    <p class="text-slate-400 text-sm">Began working as an IT Support Specialist —
+                                        hardware diagnostics, network setup, and troubleshooting for local businesses.
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- Timeline Dot -->
+                            <div class="absolute left-4 md:left-1/2 top-6 w-3 h-3 -translate-x-1/2 md:-translate-x-1/2">
+                                <div
+                                    class="w-4 h-4 bg-orange-400 rounded-full ring-4 ring-orange-400/20 group-hover:ring-orange-400/40 transition-all">
+                                </div>
+                            </div>
+                            <div class="md:w-5/12 md:pl-12"></div>
+                        </div>
+
+                        <!-- Timeline Entry 2: 2023 -->
+                        <div class="relative flex flex-col md:flex-row md:justify-between mb-12 group">
+                            <div class="md:w-5/12 md:pr-12 hidden md:block"></div>
+                            <!-- Timeline Dot -->
+                            <div class="absolute left-4 md:left-1/2 top-6 w-3 h-3 -translate-x-1/2 md:-translate-x-1/2">
+                                <div
+                                    class="w-4 h-4 bg-emerald-400 rounded-full ring-4 ring-emerald-400/20 group-hover:ring-emerald-400/40 transition-all">
+                                </div>
+                            </div>
+                            <div class="md:w-5/12 md:pl-12 pl-12">
+                                <div class="glass-card rounded-2xl p-6 hover-glow">
+                                    <span
+                                        class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-bold rounded-full mb-3">2023</span>
+                                    <h3 class="text-lg font-bold text-white mb-2">Advanced Network Skills</h3>
+                                    <p class="text-slate-400 text-sm">Resolved 100+ technical issues. Expanded skills in
+                                        LAN/WAN configuration, TCP/IP, and system administration.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Timeline Entry 3: 2024 -->
+                        <div class="relative flex flex-col md:flex-row md:justify-between mb-12 group">
+                            <div class="md:w-5/12 md:text-right md:pr-12 pl-12 md:pl-0">
+                                <div class="glass-card rounded-2xl p-6 hover-glow">
+                                    <span
+                                        class="inline-block px-3 py-1 bg-cyan-500/20 text-cyan-400 text-xs font-bold rounded-full mb-3">2024</span>
+                                    <h3 class="text-lg font-bold text-white mb-2">ISE at Erbil Technical College</h3>
+                                    <p class="text-slate-400 text-sm">Enrolled in Information Systems Engineering.
+                                        Started learning Java, OOP principles, data structures, and database design.</p>
+                                </div>
+                            </div>
+                            <div class="absolute left-4 md:left-1/2 top-6 w-3 h-3 -translate-x-1/2 md:-translate-x-1/2">
+                                <div
+                                    class="w-4 h-4 bg-cyan-400 rounded-full ring-4 ring-cyan-400/20 group-hover:ring-cyan-400/40 transition-all">
+                                </div>
+                            </div>
+                            <div class="md:w-5/12 md:pl-12"></div>
+                        </div>
+
+                        <!-- Timeline Entry 4: 2025 -->
+                        <div class="relative flex flex-col md:flex-row md:justify-between mb-12 group">
+                            <div class="md:w-5/12 md:pr-12 hidden md:block"></div>
+                            <div class="absolute left-4 md:left-1/2 top-6 w-3 h-3 -translate-x-1/2 md:-translate-x-1/2">
+                                <div
+                                    class="w-4 h-4 bg-violet-400 rounded-full ring-4 ring-violet-400/20 group-hover:ring-violet-400/40 transition-all">
+                                </div>
+                            </div>
+                            <div class="md:w-5/12 md:pl-12 pl-12">
+                                <div class="glass-card rounded-2xl p-6 hover-glow">
+                                    <span
+                                        class="inline-block px-3 py-1 bg-violet-500/20 text-violet-400 text-xs font-bold rounded-full mb-3">2025</span>
+                                    <h3 class="text-lg font-bold text-white mb-2">Full-Stack Dev Journey</h3>
+                                    <p class="text-slate-400 text-sm">Built Wasta App (Flutter), QR Code Generator
+                                        (Next.js), Kurd Smart Library, and Aurora Calculator. Explored React,
+                                        TypeScript, and Firebase.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Timeline Entry 5: 2026 -->
+                        <div class="relative flex flex-col md:flex-row md:justify-between group">
+                            <div class="md:w-5/12 md:text-right md:pr-12 pl-12 md:pl-0">
+                                <div class="glass-card rounded-2xl p-6 hover-glow border border-cyan-500/30">
+                                    <span
+                                        class="inline-block px-3 py-1 bg-gradient-to-r from-cyan-500 to-blue-500 text-white text-xs font-bold rounded-full mb-3">2026
+                                        — Now</span>
+                                    <h3 class="text-lg font-bold text-white mb-2">Seeking Opportunities</h3>
+                                    <p class="text-slate-400 text-sm">Expanding portfolio, refining full-stack skills,
+                                        and actively looking for internships and collaboration opportunities.</p>
+                                </div>
+                            </div>
+                            <div class="absolute left-4 md:left-1/2 top-6 w-3 h-3 -translate-x-1/2 md:-translate-x-1/2">
+                                <div
+                                    class="w-5 h-5 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full ring-4 ring-cyan-400/30 group-hover:ring-cyan-400/50 transition-all animate-pulse">
+                                </div>
+                            </div>
+                            <div class="md:w-5/12 md:pl-12"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-24 relative">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="fade-up">
+                    <!-- Section Header -->
+                    <div class="text-center mb-16">
+                        <p class="text-cyan-400 font-semibold mb-3 tracking-wider uppercase text-sm">Portfolio</p>
+                        <h2 class="text-4xl sm:text-5xl font-bold gradient-text">Featured Projects</h2>
+                    </div>
+
+                    <!-- Project Cards Grid -->
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                        <div class="glass-card rounded-3xl overflow-hidden hover-glow group">
+                            <!-- Project Header/Image -->
+                            <div
+                                class="relative h-64 bg-gradient-to-br from-slate-800 via-slate-900 to-slate-950 overflow-hidden">
+                                <!-- Decorative Code Lines -->
+                                <div class="absolute inset-0 opacity-20">
+                                    <div class="p-6 font-mono text-xs text-cyan-400 leading-relaxed">
+                                        <div>public class ToDoApp {</div>
+                                        <div class="pl-4">private ArrayList&lt;Task&gt; tasks;</div>
+                                        <div class="pl-4 mt-2">public void addTask(Task t) {</div>
+                                        <div class="pl-8">tasks.add(t);</div>
+                                        <div class="pl-4">}</div>
+                                        <div class="pl-4 mt-2">public void markComplete(int id) {</div>
+                                        <div class="pl-8">tasks.get(id).setComplete(true);</div>
+                                        <div class="pl-4">}</div>
+                                        <div>}</div>
+                                    </div>
+                                </div>
+
+                                <!-- Central Icon -->
+                                <div class="absolute inset-0 flex items-center justify-center">
+                                    <div
+                                        class="w-24 h-24 bg-gradient-to-br from-cyan-500/20 to-blue-500/20 rounded-3xl flex items-center justify-center group-hover:scale-110 transition-transform duration-500 glow-cyan">
+                                        <i data-lucide="check-square" class="w-12 h-12 text-cyan-400"></i>
+                                    </div>
+                                </div>
+
+                                <!-- Featured Badge -->
+                                <div class="absolute top-4 right-4">
+                                    <span
+                                        class="px-3 py-1 bg-gradient-to-r from-cyan-500 to-blue-500 text-white text-xs font-bold rounded-full">
+                                        Featured
+                                    </span>
+                                </div>
+                            </div>
+
+                            <!-- Project Content -->
+                            <div class="p-8">
+                                <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
+                                    <div>
+                                        <h3
+                                            class="text-2xl font-bold text-white mb-2 group-hover:text-cyan-400 transition-colors">
+                                            Java To-Do List Application
+                                        </h3>
+                                        <p class="text-slate-500 text-sm flex items-center gap-2">
+                                            <i data-lucide="folder" class="w-4 h-4"></i>
+                                            Console Application • Personal Project
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <p class="text-slate-400 mb-6 leading-relaxed text-lg">
+                                    Engineered using <span class="text-cyan-400 font-semibold">OOP principles</span> and
+                                    <span class="text-blue-400 font-semibold">ArrayLists</span> for efficient task
+                                    management.
+                                    Features dynamic task creation, deletion, and completion tracking with a clean,
+                                    user-friendly console interface.
+                                </p>
+
+                                <!-- Tech Tags -->
+                                <div class="flex flex-wrap gap-2 mb-8">
+                                    <span
+                                        class="px-4 py-1.5 bg-orange-500/10 text-orange-400 text-sm font-semibold rounded-full border border-orange-500/20">
+                                        Java
+                                    </span>
+                                    <span
+                                        class="px-4 py-1.5 bg-purple-500/10 text-purple-400 text-sm font-semibold rounded-full border border-purple-500/20">
+                                        OOP
+                                    </span>
+                                    <span
+                                        class="px-4 py-1.5 bg-cyan-500/10 text-cyan-400 text-sm font-semibold rounded-full border border-cyan-500/20">
+                                        ArrayList
+                                    </span>
+                                    <span
+                                        class="px-4 py-1.5 bg-blue-500/10 text-blue-400 text-sm font-semibold rounded-full border border-blue-500/20">
+                                        Console App
+                                    </span>
+                                </div>
+
+                                <!-- GitHub Button -->
+                                <a href="https://github.com/DiyarNzar" target="_blank" rel="noopener noreferrer"
+                                    class="inline-flex items-center gap-3 px-6 py-3.5 bg-slate-800 hover:bg-slate-700 text-white font-semibold rounded-xl transition-all group/btn">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                        <path fill-rule="evenodd"
+                                            d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                                            clip-rule="evenodd" />
+                                    </svg>
+                                    <span>View on GitHub</span>
+                                    <i data-lucide="external-link"
+                                        class="w-4 h-4 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- QR Code Generator Project Card -->
+                        <div class="glass-card rounded-3xl overflow-hidden hover-glow group">
+                            <!-- Project Header/Image -->
+                            <div
+                                class="relative h-64 bg-gradient-to-br from-violet-950 via-slate-900 to-indigo-950 overflow-hidden">
+                                <!-- Decorative Code Lines -->
+                                <div class="absolute inset-0 opacity-20">
+                                    <div class="p-6 font-mono text-xs text-violet-400 leading-relaxed">
+                                        <div>import { QRCodeSVG } from 'qrcode.react';</div>
+                                        <div class="pl-4 mt-2">const QRGenerator: FC = () =&gt; {</div>
+                                        <div class="pl-8">const [data, setData] = useState('');</div>
+                                        <div class="pl-8">const suggestions = useAIDetect(data);</div>
+                                        <div class="pl-8 mt-2">return (</div>
+                                        <div class="pl-12">&lt;QRCodeSVG value={data} /&gt;</div>
+                                        <div class="pl-8">);</div>
+                                        <div class="pl-4">};</div>
+                                    </div>
+                                </div>
+
+                                <!-- Central Icon -->
+                                <div class="absolute inset-0 flex items-center justify-center">
+                                    <div class="w-24 h-24 bg-gradient-to-br from-violet-500/20 to-indigo-500/20 rounded-3xl flex items-center justify-center group-hover:scale-110 transition-transform duration-500"
+                                        style="box-shadow: 0 0 60px rgba(139, 92, 246, 0.3), 0 0 100px rgba(139, 92, 246, 0.1);">
+                                        <i data-lucide="qr-code" class="w-12 h-12 text-violet-400"></i>
+                                    </div>
+                                </div>
+
+                                <!-- Featured Badge -->
+                                <div class="absolute top-4 right-4">
+                                    <span
+                                        class="px-3 py-1 bg-gradient-to-r from-violet-500 to-indigo-500 text-white text-xs font-bold rounded-full">
+                                        ⭐ Featured
+                                    </span>
+                                </div>
+
+                                <!-- Enterprise Badge -->
+                                <div class="absolute top-4 left-4">
+                                    <span
+                                        class="px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-bold rounded-full border border-emerald-500/30">
+                                        Enterprise-Grade
+                                    </span>
+                                </div>
+                            </div>
+
+                            <!-- Project Content -->
+                            <div class="p-8">
+                                <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
+                                    <div>
+                                        <h3
+                                            class="text-2xl font-bold text-white mb-2 group-hover:text-violet-400 transition-colors">
+                                            QR Code Generator
+                                        </h3>
+                                        <p class="text-slate-500 text-sm flex items-center gap-2">
+                                            <i data-lucide="globe" class="w-4 h-4"></i>
+                                            Next.js Full-Stack Application • Academic Project
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <p class="text-slate-400 mb-6 leading-relaxed">
+                                    An enterprise-grade QR code solution featuring
+                                    <span class="text-violet-400 font-semibold">AI-powered suggestions</span>,
+                                    <span class="text-indigo-400 font-semibold">multi-workspace management</span>,
+                                    real-time customization, and robust file persistence.
+                                    Supports URL, Text, WiFi, and vCard QR types with logo embedding and
+                                    dark/light theming.
+                                </p>
+
+                                <!-- Tech Tags -->
+                                <div class="flex flex-wrap gap-2 mb-8">
+                                    <span
+                                        class="px-4 py-1.5 bg-slate-500/10 text-slate-300 text-sm font-semibold rounded-full border border-slate-500/20">
+                                        Next.js 16
+                                    </span>
+                                    <span
+                                        class="px-4 py-1.5 bg-sky-500/10 text-sky-400 text-sm font-semibold rounded-full border border-sky-500/20">
+                                        React 19
+                                    </span>
+                                    <span
+                                        class="px-4 py-1.5 bg-blue-500/10 text-blue-400 text-sm font-semibold rounded-full border border-blue-500/20">
+                                        TypeScript
+                                    </span>
+                                    <span
+                                        class="px-4 py-1.5 bg-cyan-500/10 text-cyan-400 text-sm font-semibold rounded-full border border-cyan-500/20">
+                                        Tailwind 4.0
+                                    </span>
+                                    <span
+                                        class="px-4 py-1.5 bg-violet-500/10 text-violet-400 text-sm font-semibold rounded-full border border-violet-500/20">
+                                        AI Detection
+                                    </span>
+                                </div>
+
+                                <!-- Action Buttons -->
+                                <div class="flex flex-wrap gap-3">
+                                    <!-- GitHub Button -->
+                                    <a href="https://github.com/DiyarNzar/qr-generator" target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="inline-flex items-center gap-3 px-6 py-3.5 bg-slate-800 hover:bg-slate-700 text-white font-semibold rounded-xl transition-all group/btn">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                            <path fill-rule="evenodd"
+                                                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                                                clip-rule="evenodd" />
+                                        </svg>
+                                        <span>Source Code</span>
+                                        <i data-lucide="external-link"
+                                            class="w-4 h-4 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform"></i>
+                                    </a>
+
+                                    <!-- Live Demo Button -->
+                                    <span
+                                        class="inline-flex items-center gap-3 px-6 py-3.5 border border-slate-600/30 text-slate-500 font-semibold rounded-xl cursor-not-allowed opacity-60">
+                                        <i data-lucide="play-circle" class="w-5 h-5"></i>
+                                        <span>Coming Soon</span>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- END QR Code Generator Project Card -->
+
+                        <!-- Wasta App Project Card -->
+                        <div class="glass-card rounded-3xl overflow-hidden hover-glow group">
+                            <div
+                                class="relative h-64 bg-gradient-to-br from-amber-950 via-slate-900 to-orange-950 overflow-hidden">
+                                <div class="absolute inset-0 opacity-20">
+                                    <div class="p-6 font-mono text-xs text-amber-400 leading-relaxed">
+                                        <div>class WastaApp extends StatefulWidget {</div>
+                                        <div class="pl-4 mt-2">final DatabaseService db;</div>
+                                        <div class="pl-4">final AuthService auth;</div>
+                                        <div class="pl-4 mt-2">@override</div>
+                                        <div class="pl-4">State createState() =&gt;</div>
+                                        <div class="pl-8">_WastaAppState();</div>
+                                        <div>}</div>
+                                    </div>
+                                </div>
+                                <div class="absolute inset-0 flex items-center justify-center">
+                                    <div class="w-24 h-24 bg-gradient-to-br from-amber-500/20 to-orange-500/20 rounded-3xl flex items-center justify-center group-hover:scale-110 transition-transform duration-500"
+                                        style="box-shadow: 0 0 60px rgba(245, 158, 11, 0.3), 0 0 100px rgba(245, 158, 11, 0.1);">
+                                        <i data-lucide="wrench" class="w-12 h-12 text-amber-400"></i>
+                                    </div>
+                                </div>
+                                <div class="absolute top-4 right-4">
+                                    <span
+                                        class="px-3 py-1 bg-gradient-to-r from-amber-500 to-orange-500 text-white text-xs font-bold rounded-full">
+                                        Mobile App
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="p-8">
+                                <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
+                                    <div>
+                                        <h3
+                                            class="text-2xl font-bold text-white mb-2 group-hover:text-amber-400 transition-colors">
+                                            Wasta — Service Booking
+                                        </h3>
+                                        <p class="text-slate-500 text-sm flex items-center gap-2">
+                                            <i data-lucide="smartphone" class="w-4 h-4"></i>
+                                            Flutter Mobile App • Personal Project
+                                        </p>
+                                    </div>
+                                </div>
+                                <p class="text-slate-400 mb-6 leading-relaxed">
+                                    A full-featured service booking platform with
+                                    <span class="text-amber-400 font-semibold">role-based auth</span>,
+                                    <span class="text-orange-400 font-semibold">provider dashboards</span>,
+                                    rating system, and admin approval workflows. Built with Firebase backend.
+                                </p>
+                                <div class="flex flex-wrap gap-2 mb-8">
+                                    <span
+                                        class="px-4 py-1.5 bg-sky-500/10 text-sky-400 text-sm font-semibold rounded-full border border-sky-500/20">Flutter</span>
+                                    <span
+                                        class="px-4 py-1.5 bg-blue-500/10 text-blue-400 text-sm font-semibold rounded-full border border-blue-500/20">Dart</span>
+                                    <span
+                                        class="px-4 py-1.5 bg-amber-500/10 text-amber-400 text-sm font-semibold rounded-full border border-amber-500/20">Firebase</span>
+                                    <span
+                                        class="px-4 py-1.5 bg-emerald-500/10 text-emerald-400 text-sm font-semibold rounded-full border border-emerald-500/20">SQLite</span>
+                                </div>
+                                <a href="https://github.com/DiyarNzar" target="_blank" rel="noopener noreferrer"
+                                    class="inline-flex items-center gap-3 px-6 py-3.5 bg-slate-800 hover:bg-slate-700 text-white font-semibold rounded-xl transition-all group/btn">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                        <path fill-rule="evenodd"
+                                            d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                                            clip-rule="evenodd" />
+                                    </svg>
+                                    <span>View on GitHub</span>
+                                    <i data-lucide="external-link"
+                                        class="w-4 h-4 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Kurd Smart Library Project Card -->
+                        <div class="glass-card rounded-3xl overflow-hidden hover-glow group">
+                            <div
+                                class="relative h-64 bg-gradient-to-br from-teal-950 via-slate-900 to-emerald-950 overflow-hidden">
+                                <div class="absolute inset-0 opacity-20">
+                                    <div class="p-6 font-mono text-xs text-teal-400 leading-relaxed">
+                                        <div>export default function Library() {</div>
+                                        <div class="pl-4 mt-2">const [books, setBooks] = useState([]);</div>
+                                        <div class="pl-4">const { locale, dir } = useI18n();</div>
+                                        <div class="pl-4 mt-2">return (</div>
+                                        <div class="pl-8">&lt;main dir={dir}&gt;</div>
+                                        <div class="pl-12">&lt;BookGrid books={books} /&gt;</div>
+                                        <div class="pl-8">&lt;/main&gt;</div>
+                                        <div class="pl-4">);</div>
+                                        <div>}</div>
+                                    </div>
+                                </div>
+                                <div class="absolute inset-0 flex items-center justify-center">
+                                    <div class="w-24 h-24 bg-gradient-to-br from-teal-500/20 to-emerald-500/20 rounded-3xl flex items-center justify-center group-hover:scale-110 transition-transform duration-500"
+                                        style="box-shadow: 0 0 60px rgba(20, 184, 166, 0.3), 0 0 100px rgba(20, 184, 166, 0.1);">
+                                        <i data-lucide="book-open" class="w-12 h-12 text-teal-400"></i>
+                                    </div>
+                                </div>
+                                <div class="absolute top-4 right-4">
+                                    <span
+                                        class="px-3 py-1 bg-gradient-to-r from-teal-500 to-emerald-500 text-white text-xs font-bold rounded-full">
+                                        Full-Stack
+                                    </span>
+                                </div>
+                                <div class="absolute top-4 left-4">
+                                    <span
+                                        class="px-3 py-1 bg-rose-500/20 text-rose-400 text-xs font-bold rounded-full border border-rose-500/30">
+                                        RTL Support
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="p-8">
+                                <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
+                                    <div>
+                                        <h3
+                                            class="text-2xl font-bold text-white mb-2 group-hover:text-teal-400 transition-colors">
+                                            Kurd Smart Library
+                                        </h3>
+                                        <p class="text-slate-500 text-sm flex items-center gap-2">
+                                            <i data-lucide="globe" class="w-4 h-4"></i>
+                                            Next.js Web Application • Academic Project
+                                        </p>
+                                    </div>
+                                </div>
+                                <p class="text-slate-400 mb-6 leading-relaxed">
+                                    A modern digital library system with
+                                    <span class="text-teal-400 font-semibold">RTL/LTR layout support</span>,
+                                    <span class="text-emerald-400 font-semibold">Kurdish/Arabic/English</span>
+                                    interfaces,
+                                    and a premium reading experience with warm-toned design.
+                                </p>
+                                <div class="flex flex-wrap gap-2 mb-8">
+                                    <span
+                                        class="px-4 py-1.5 bg-slate-500/10 text-slate-300 text-sm font-semibold rounded-full border border-slate-500/20">Next.js</span>
+                                    <span
+                                        class="px-4 py-1.5 bg-sky-500/10 text-sky-400 text-sm font-semibold rounded-full border border-sky-500/20">React</span>
+                                    <span
+                                        class="px-4 py-1.5 bg-cyan-500/10 text-cyan-400 text-sm font-semibold rounded-full border border-cyan-500/20">Tailwind</span>
+                                    <span
+                                        class="px-4 py-1.5 bg-rose-500/10 text-rose-400 text-sm font-semibold rounded-full border border-rose-500/20">i18n
+                                        RTL</span>
+                                </div>
+                                <a href="https://github.com/DiyarNzar" target="_blank" rel="noopener noreferrer"
+                                    class="inline-flex items-center gap-3 px-6 py-3.5 bg-slate-800 hover:bg-slate-700 text-white font-semibold rounded-xl transition-all group/btn">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                        <path fill-rule="evenodd"
+                                            d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                                            clip-rule="evenodd" />
+                                    </svg>
+                                    <span>View on GitHub</span>
+                                    <i data-lucide="external-link"
+                                        class="w-4 h-4 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Aurora Calculator Project Card -->
+                        <div class="glass-card rounded-3xl overflow-hidden hover-glow group">
+                            <div
+                                class="relative h-64 bg-gradient-to-br from-pink-950 via-slate-900 to-rose-950 overflow-hidden">
+                                <div class="absolute inset-0 opacity-20">
+                                    <div class="p-6 font-mono text-xs text-pink-400 leading-relaxed">
+                                        <div>class AuroraCalculator extends StatefulWidget {</div>
+                                        <div class="pl-4 mt-2">@override</div>
+                                        <div class="pl-4">_AuroraState createState() =&gt;</div>
+                                        <div class="pl-8">_AuroraState();</div>
+                                        <div class="pl-4 mt-2">// Glassmorphism UI</div>
+                                        <div class="pl-4">// Neon purple accents</div>
+                                        <div class="pl-4">// Smart input bar</div>
+                                        <div>}</div>
+                                    </div>
+                                </div>
+                                <div class="absolute inset-0 flex items-center justify-center">
+                                    <div class="w-24 h-24 bg-gradient-to-br from-pink-500/20 to-rose-500/20 rounded-3xl flex items-center justify-center group-hover:scale-110 transition-transform duration-500"
+                                        style="box-shadow: 0 0 60px rgba(236, 72, 153, 0.3), 0 0 100px rgba(236, 72, 153, 0.1);">
+                                        <i data-lucide="calculator" class="w-12 h-12 text-pink-400"></i>
+                                    </div>
+                                </div>
+                                <div class="absolute top-4 right-4">
+                                    <span
+                                        class="px-3 py-1 bg-gradient-to-r from-pink-500 to-rose-500 text-white text-xs font-bold rounded-full">
+                                        Mobile App
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="p-8">
+                                <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
+                                    <div>
+                                        <h3
+                                            class="text-2xl font-bold text-white mb-2 group-hover:text-pink-400 transition-colors">
+                                            Aurora Glass Calculator
+                                        </h3>
+                                        <p class="text-slate-500 text-sm flex items-center gap-2">
+                                            <i data-lucide="smartphone" class="w-4 h-4"></i>
+                                            Flutter App • Personal Project
+                                        </p>
+                                    </div>
+                                </div>
+                                <p class="text-slate-400 mb-6 leading-relaxed">
+                                    A visually stunning calculator with
+                                    <span class="text-pink-400 font-semibold">glassmorphism design</span>,
+                                    <span class="text-rose-400 font-semibold">neon accents</span>,
+                                    and a smart AI-ready input bar. Features fluid animations and dark aurora
+                                    aesthetics.
+                                </p>
+                                <div class="flex flex-wrap gap-2 mb-8">
+                                    <span
+                                        class="px-4 py-1.5 bg-sky-500/10 text-sky-400 text-sm font-semibold rounded-full border border-sky-500/20">Flutter</span>
+                                    <span
+                                        class="px-4 py-1.5 bg-blue-500/10 text-blue-400 text-sm font-semibold rounded-full border border-blue-500/20">Dart</span>
+                                    <span
+                                        class="px-4 py-1.5 bg-pink-500/10 text-pink-400 text-sm font-semibold rounded-full border border-pink-500/20">Glassmorphism</span>
+                                </div>
+                                <a href="https://github.com/DiyarNzar" target="_blank" rel="noopener noreferrer"
+                                    class="inline-flex items-center gap-3 px-6 py-3.5 bg-slate-800 hover:bg-slate-700 text-white font-semibold rounded-xl transition-all group/btn">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                        <path fill-rule="evenodd"
+                                            d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                                            clip-rule="evenodd" />
+                                    </svg>
+                                    <span>View on GitHub</span>
+                                    <i data-lucide="external-link"
+                                        class="w-4 h-4 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Portfolio Website Project Card -->
+                        <div class="glass-card rounded-3xl overflow-hidden hover-glow group">
+                            <div
+                                class="relative h-64 bg-gradient-to-br from-cyan-950 via-slate-900 to-blue-950 overflow-hidden">
+                                <div class="absolute inset-0 opacity-20">
+                                    <div class="p-6 font-mono text-xs text-cyan-400 leading-relaxed">
+                                        <div>&lt;section id="hero"&gt;</div>
+                                        <div class="pl-4">&lt;h1 class="gradient-text"&gt;</div>
+                                        <div class="pl-8">Hi, I'm Diyar Nzar</div>
+                                        <div class="pl-4">&lt;/h1&gt;</div>
+                                        <div class="pl-4 mt-2">&lt;div class="glass-card"&gt;</div>
+                                        <div class="pl-8">// QR Generator Widget</div>
+                                        <div class="pl-8">// Contact Form</div>
+                                        <div class="pl-4">&lt;/div&gt;</div>
+                                        <div>&lt;/section&gt;</div>
+                                    </div>
+                                </div>
+                                <div class="absolute inset-0 flex items-center justify-center">
+                                    <div class="w-24 h-24 bg-gradient-to-br from-cyan-500/20 to-blue-500/20 rounded-3xl flex items-center justify-center group-hover:scale-110 transition-transform duration-500"
+                                        style="box-shadow: 0 0 60px rgba(6, 182, 212, 0.3), 0 0 100px rgba(6, 182, 212, 0.1);">
+                                        <i data-lucide="layout-dashboard" class="w-12 h-12 text-cyan-400"></i>
+                                    </div>
+                                </div>
+                                <div class="absolute top-4 right-4">
+                                    <span
+                                        class="px-3 py-1 bg-gradient-to-r from-cyan-500 to-blue-500 text-white text-xs font-bold rounded-full">
+                                        This Site
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="p-8">
+                                <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
+                                    <div>
+                                        <h3
+                                            class="text-2xl font-bold text-white mb-2 group-hover:text-cyan-400 transition-colors">
+                                            Portfolio Website
+                                        </h3>
+                                        <p class="text-slate-500 text-sm flex items-center gap-2">
+                                            <i data-lucide="globe" class="w-4 h-4"></i>
+                                            Static Website • Personal Project
+                                        </p>
+                                    </div>
+                                </div>
+                                <p class="text-slate-400 mb-6 leading-relaxed">
+                                    The site you're on now! A
+                                    <span class="text-cyan-400 font-semibold">glassmorphism-styled</span> portfolio with
+                                    <span class="text-blue-400 font-semibold">embedded live tools</span>,
+                                    terminal widget, animated bento grid, and dark/light theme toggle.
+                                </p>
+                                <div class="flex flex-wrap gap-2 mb-8">
+                                    <span
+                                        class="px-4 py-1.5 bg-orange-500/10 text-orange-400 text-sm font-semibold rounded-full border border-orange-500/20">HTML5</span>
+                                    <span
+                                        class="px-4 py-1.5 bg-cyan-500/10 text-cyan-400 text-sm font-semibold rounded-full border border-cyan-500/20">Tailwind</span>
+                                    <span
+                                        class="px-4 py-1.5 bg-yellow-500/10 text-yellow-400 text-sm font-semibold rounded-full border border-yellow-500/20">JavaScript</span>
+                                </div>
+                                <a href="https://github.com/DiyarNzar" target="_blank" rel="noopener noreferrer"
+                                    class="inline-flex items-center gap-3 px-6 py-3.5 bg-slate-800 hover:bg-slate-700 text-white font-semibold rounded-xl transition-all group/btn">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                        <path fill-rule="evenodd"
+                                            d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                                            clip-rule="evenodd" />
+                                    </svg>
+                                    <span>View on GitHub</span>
+                                    <i data-lucide="external-link"
+                                        class="w-4 h-4 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- GitHub CTA -->
+                    <div class="text-center mt-12">
+                        <a href="https://github.com/DiyarNzar" target="_blank" rel="noopener noreferrer"
+                            class="inline-flex items-center gap-3 px-6 py-3 glass-card rounded-xl hover:bg-slate-800/60 text-slate-400 hover:text-cyan-400 transition-all group/gh">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path fill-rule="evenodd"
+                                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                            <span class="font-medium">View all projects on GitHub</span>
+                            <i data-lucide="arrow-right"
+                                class="w-4 h-4 group-hover/gh:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QR Code Generator Tool Section -->
+        <section id="qr-tool" class="py-24 relative">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="fade-up">
+                    <!-- Section Header -->
+                    <div class="text-center mb-16">
+                        <p class="text-violet-400 font-semibold mb-3 tracking-wider uppercase text-sm">Live Demo</p>
+                        <h2 class="text-4xl sm:text-5xl font-bold gradient-text">QR Code Generator</h2>
+                        <p class="text-slate-400 mt-4 max-w-xl mx-auto text-lg">
+                            Generate, customize, and download QR codes instantly — right here.
+                        </p>
+                    </div>
+
+                    <div class="grid lg:grid-cols-2 gap-8 items-start">
+
+                        <!-- Left: Input Panel -->
+                        <div class="glass-card rounded-3xl p-8 hover-glow">
+                            <!-- Tabs -->
+                            <div class="flex flex-wrap gap-2 mb-8" role="tablist" aria-label="QR Code type">
+                                <button
+                                    class="qr-tab active px-5 py-2.5 rounded-xl text-sm font-semibold transition-all"
+                                    data-tab="url" role="tab" aria-selected="true">
+                                    <span class="flex items-center gap-2"><i data-lucide="link" class="w-4 h-4"></i>
+                                        URL</span>
+                                </button>
+                                <button class="qr-tab px-5 py-2.5 rounded-xl text-sm font-semibold transition-all"
+                                    data-tab="text" role="tab" aria-selected="false">
+                                    <span class="flex items-center gap-2"><i data-lucide="type" class="w-4 h-4"></i>
+                                        Text</span>
+                                </button>
+                                <button class="qr-tab px-5 py-2.5 rounded-xl text-sm font-semibold transition-all"
+                                    data-tab="wifi" role="tab" aria-selected="false">
+                                    <span class="flex items-center gap-2"><i data-lucide="wifi" class="w-4 h-4"></i>
+                                        WiFi</span>
+                                </button>
+                                <button class="qr-tab px-5 py-2.5 rounded-xl text-sm font-semibold transition-all"
+                                    data-tab="vcard" role="tab" aria-selected="false">
+                                    <span class="flex items-center gap-2"><i data-lucide="user" class="w-4 h-4"></i>
+                                        vCard</span>
+                                </button>
+                            </div>
+
+                            <!-- URL Form -->
+                            <div id="qr-form-url" class="qr-form space-y-4">
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-300 mb-2">Website URL</label>
+                                    <div class="flex">
+                                        <span
+                                            class="inline-flex items-center px-4 rounded-l-xl bg-slate-800/80 border border-r-0 border-slate-700/50 text-slate-400 text-sm font-mono">https://</span>
+                                        <input type="text" id="qr-url-input" placeholder="github.com/DiyarNzar"
+                                            class="flex-1 px-4 py-3 bg-slate-800/50 border border-slate-700/50 rounded-r-xl text-white placeholder-slate-500 focus:outline-none focus:border-violet-500/50 focus:ring-1 focus:ring-violet-500/30 transition-all">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Text Form -->
+                            <div id="qr-form-text" class="qr-form space-y-4 hidden">
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-300 mb-2">Your Text</label>
+                                    <textarea id="qr-text-input" rows="4"
+                                        placeholder="Enter any text, message, or note..."
+                                        class="w-full px-4 py-3 bg-slate-800/50 border border-slate-700/50 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-violet-500/50 focus:ring-1 focus:ring-violet-500/30 transition-all resize-none"></textarea>
+                                </div>
+                            </div>
+
+                            <!-- WiFi Form -->
+                            <div id="qr-form-wifi" class="qr-form space-y-4 hidden">
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-300 mb-2">Network Name
+                                        (SSID)</label>
+                                    <input type="text" id="qr-wifi-ssid" placeholder="MyNetwork"
+                                        class="w-full px-4 py-3 bg-slate-800/50 border border-slate-700/50 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-violet-500/50 focus:ring-1 focus:ring-violet-500/30 transition-all">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-300 mb-2">Password</label>
+                                    <input type="password" id="qr-wifi-pass" placeholder="••••••••"
+                                        class="w-full px-4 py-3 bg-slate-800/50 border border-slate-700/50 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-violet-500/50 focus:ring-1 focus:ring-violet-500/30 transition-all">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-300 mb-2">Security</label>
+                                    <select id="qr-wifi-security"
+                                        class="w-full px-4 py-3 bg-slate-800/50 border border-slate-700/50 rounded-xl text-white focus:outline-none focus:border-violet-500/50 focus:ring-1 focus:ring-violet-500/30 transition-all">
+                                        <option value="WPA" class="bg-slate-900">WPA/WPA2</option>
+                                        <option value="WEP" class="bg-slate-900">WEP</option>
+                                        <option value="nopass" class="bg-slate-900">None</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- vCard Form -->
+                            <div id="qr-form-vcard" class="qr-form space-y-4 hidden">
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-sm font-medium text-slate-300 mb-2">First Name</label>
+                                        <input type="text" id="qr-vcard-fname" placeholder="Diyar"
+                                            class="w-full px-4 py-3 bg-slate-800/50 border border-slate-700/50 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-violet-500/50 focus:ring-1 focus:ring-violet-500/30 transition-all">
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-medium text-slate-300 mb-2">Last Name</label>
+                                        <input type="text" id="qr-vcard-lname" placeholder="Nzar"
+                                            class="w-full px-4 py-3 bg-slate-800/50 border border-slate-700/50 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-violet-500/50 focus:ring-1 focus:ring-violet-500/30 transition-all">
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-300 mb-2">Phone</label>
+                                    <input type="tel" id="qr-vcard-phone" placeholder="+964 750 343 0171"
+                                        class="w-full px-4 py-3 bg-slate-800/50 border border-slate-700/50 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-violet-500/50 focus:ring-1 focus:ring-violet-500/30 transition-all">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-300 mb-2">Email</label>
+                                    <input type="email" id="qr-vcard-email" placeholder="diyarnzar11@gmail.com"
+                                        class="w-full px-4 py-3 bg-slate-800/50 border border-slate-700/50 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-violet-500/50 focus:ring-1 focus:ring-violet-500/30 transition-all">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-300 mb-2">Organization</label>
+                                    <input type="text" id="qr-vcard-org"
+                                        placeholder="Erbil Technical Engineering College"
+                                        class="w-full px-4 py-3 bg-slate-800/50 border border-slate-700/50 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-violet-500/50 focus:ring-1 focus:ring-violet-500/30 transition-all">
+                                </div>
+                            </div>
+
+                            <!-- Customization Controls -->
+                            <div class="mt-8 pt-8 border-t border-slate-700/30">
+                                <h4 class="text-white font-semibold mb-5 flex items-center gap-2">
+                                    <i data-lucide="palette" class="w-5 h-5 text-violet-400"></i> Customize
+                                </h4>
+                                <div class="grid grid-cols-2 gap-4 mb-4">
+                                    <div>
+                                        <label class="block text-xs font-medium text-slate-400 mb-2">Foreground</label>
+                                        <div class="flex items-center gap-3">
+                                            <input type="color" id="qr-fg-color" value="#8b5cf6"
+                                                class="w-10 h-10 rounded-lg cursor-pointer border-2 border-slate-700/50 bg-transparent">
+                                            <span id="qr-fg-hex" class="text-slate-400 text-sm font-mono">#8b5cf6</span>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-medium text-slate-400 mb-2">Background</label>
+                                        <div class="flex items-center gap-3">
+                                            <input type="color" id="qr-bg-color" value="#ffffff"
+                                                class="w-10 h-10 rounded-lg cursor-pointer border-2 border-slate-700/50 bg-transparent">
+                                            <span id="qr-bg-hex" class="text-slate-400 text-sm font-mono">#ffffff</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="mb-4">
+                                    <label class="block text-xs font-medium text-slate-400 mb-2">Size: <span
+                                            id="qr-size-label">256</span>px</label>
+                                    <input type="range" id="qr-size" min="128" max="512" value="256" step="16"
+                                        class="w-full h-2 bg-slate-700 rounded-lg appearance-none cursor-pointer accent-violet-500">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-medium text-slate-400 mb-2">Error
+                                        Correction</label>
+                                    <div class="flex gap-2">
+                                        <button
+                                            class="qr-ec-btn px-4 py-2 rounded-lg text-xs font-semibold bg-slate-800/50 text-slate-400 hover:text-white transition-all"
+                                            data-level="L">L (7%)</button>
+                                        <button
+                                            class="qr-ec-btn active px-4 py-2 rounded-lg text-xs font-semibold bg-violet-500/20 text-violet-400 border border-violet-500/30 transition-all"
+                                            data-level="M">M (15%)</button>
+                                        <button
+                                            class="qr-ec-btn px-4 py-2 rounded-lg text-xs font-semibold bg-slate-800/50 text-slate-400 hover:text-white transition-all"
+                                            data-level="Q">Q (25%)</button>
+                                        <button
+                                            class="qr-ec-btn px-4 py-2 rounded-lg text-xs font-semibold bg-slate-800/50 text-slate-400 hover:text-white transition-all"
+                                            data-level="H">H (30%)</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right: QR Code Preview -->
+                        <div class="flex flex-col items-center gap-6">
+                            <div class="glass-card rounded-3xl p-10 hover-glow w-full flex flex-col items-center">
+                                <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-2">
+                                    <i data-lucide="qr-code" class="w-6 h-6 text-violet-400"></i> Preview
+                                </h3>
+
+                                <!-- QR Code Canvas Container -->
+                                <div id="qr-preview" class="bg-white rounded-2xl p-6 flex items-center justify-center"
+                                    style="min-width:200px;min-height:200px;">
+                                    <div class="text-center py-8">
+                                        <i data-lucide="qr-code" class="w-16 h-16 text-slate-300 mx-auto mb-3"></i>
+                                        <p class="text-slate-400 text-sm font-medium">Enter data to generate</p>
+                                    </div>
+                                </div>
+
+                                <!-- Encoded Data Display -->
+                                <div id="qr-data-display" class="mt-4 w-full hidden">
+                                    <div class="px-4 py-3 bg-slate-800/50 rounded-xl">
+                                        <p class="text-xs text-slate-500 mb-1">Encoded Data</p>
+                                        <p id="qr-data-text" class="text-slate-300 text-sm font-mono break-all"></p>
+                                    </div>
+                                </div>
+
+                                <!-- Action Buttons -->
+                                <div class="flex flex-wrap gap-3 mt-6 w-full justify-center">
+                                    <button id="qr-download-btn" disabled
+                                        class="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-violet-500 to-indigo-500 hover:from-violet-400 hover:to-indigo-400 text-white font-semibold rounded-xl transition-all hover:shadow-lg hover:shadow-violet-500/25 disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:shadow-none">
+                                        <i data-lucide="download" class="w-4 h-4"></i> Download PNG
+                                    </button>
+                                    <button id="qr-copy-btn" disabled
+                                        class="inline-flex items-center gap-2 px-6 py-3 glass-card hover:bg-slate-800/60 text-slate-300 font-semibold rounded-xl transition-all disabled:opacity-40 disabled:cursor-not-allowed">
+                                        <i data-lucide="copy" class="w-4 h-4"></i> <span>Copy Data</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Info Badge -->
+                            <div class="glass-card rounded-2xl px-6 py-4 w-full">
+                                <div class="flex items-start gap-3">
+                                    <i data-lucide="shield-check"
+                                        class="w-5 h-5 text-emerald-400 mt-0.5 flex-shrink-0"></i>
+                                    <div>
+                                        <p class="text-white text-sm font-semibold">100% Client-Side</p>
+                                        <p class="text-slate-400 text-xs mt-1">All QR codes are generated locally in
+                                            your browser. No data is sent to any server.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 relative">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="fade-up">
+                    <!-- Section Header -->
+                    <div class="text-center mb-16">
+                        <p class="text-cyan-400 font-semibold mb-3 tracking-wider uppercase text-sm">Contact</p>
+                        <h2 class="text-4xl sm:text-5xl font-bold gradient-text">Let's Connect</h2>
+                        <p class="text-slate-400 mt-4 max-w-xl mx-auto text-lg">
+                            Have a question or want to work together? Feel free to reach out!
+                        </p>
+                    </div>
+
+                    <!-- 2-Column Layout: Form + Info -->
+                    <div class="grid lg:grid-cols-5 gap-8 max-w-5xl mx-auto">
+
+                        <!-- Left: Contact Form (3 cols) -->
+                        <div class="lg:col-span-3">
+                            <div class="glass-card rounded-3xl p-8 hover-glow">
+                                <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-2">
+                                    <i data-lucide="send" class="w-5 h-5 text-cyan-400"></i> Send a Message
+                                </h3>
+
+                                <!-- Formspree Form -->
+                                <!-- TODO: Replace xyzabcde with your real Formspree form ID from https://formspree.io -->
+                                <form id="contact-form" action="https://formspree.io/f/xyzabcde" method="POST"
+                                    class="space-y-5" novalidate>
+                                    <!-- Honeypot (spam protection) -->
+                                    <input type="text" name="_gotcha" style="display:none" tabindex="-1"
+                                        autocomplete="off">
+
+                                    <div class="grid sm:grid-cols-2 gap-4">
+                                        <div>
+                                            <label for="contact-name"
+                                                class="block text-sm font-medium text-slate-300 mb-2">Name *</label>
+                                            <input type="text" id="contact-name" name="name" required
+                                                placeholder="Diyar Nzar"
+                                                class="w-full px-4 py-3 bg-slate-800/50 border border-slate-700/50 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-cyan-500/50 focus:ring-1 focus:ring-cyan-500/30 transition-all">
+                                        </div>
+                                        <div>
+                                            <label for="contact-email"
+                                                class="block text-sm font-medium text-slate-300 mb-2">Email *</label>
+                                            <input type="email" id="contact-email" name="email" required
+                                                placeholder="you@example.com"
+                                                class="w-full px-4 py-3 bg-slate-800/50 border border-slate-700/50 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-cyan-500/50 focus:ring-1 focus:ring-cyan-500/30 transition-all">
+                                        </div>
+                                    </div>
+
+                                    <div>
+                                        <label for="contact-subject"
+                                            class="block text-sm font-medium text-slate-300 mb-2">Subject</label>
+                                        <input type="text" id="contact-subject" name="_subject"
+                                            placeholder="Project Collaboration"
+                                            class="w-full px-4 py-3 bg-slate-800/50 border border-slate-700/50 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-cyan-500/50 focus:ring-1 focus:ring-cyan-500/30 transition-all">
+                                    </div>
+
+                                    <div>
+                                        <label for="contact-message"
+                                            class="block text-sm font-medium text-slate-300 mb-2">Message *</label>
+                                        <textarea id="contact-message" name="message" required rows="5"
+                                            placeholder="Tell me about your idea..."
+                                            class="w-full px-4 py-3 bg-slate-800/50 border border-slate-700/50 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-cyan-500/50 focus:ring-1 focus:ring-cyan-500/30 transition-all resize-none"></textarea>
+                                    </div>
+
+                                    <button type="submit" id="contact-submit"
+                                        class="w-full inline-flex items-center justify-center gap-3 px-8 py-4 bg-gradient-to-r from-cyan-500 to-blue-500 hover:from-cyan-400 hover:to-blue-400 text-white font-bold rounded-xl transition-all hover:shadow-lg hover:shadow-cyan-500/25 disabled:opacity-50 disabled:cursor-not-allowed">
+                                        <i data-lucide="send" class="w-5 h-5" id="submit-icon"></i>
+                                        <span id="submit-text">Send Message</span>
+                                    </button>
+                                </form>
+
+                                <!-- Success Message (hidden by default) -->
+                                <div id="contact-success"
+                                    class="hidden mt-6 p-4 bg-emerald-500/10 border border-emerald-500/30 rounded-xl text-center">
+                                    <i data-lucide="check-circle" class="w-8 h-8 text-emerald-400 mx-auto mb-2"></i>
+                                    <p class="text-emerald-400 font-semibold">Message sent successfully!</p>
+                                    <p class="text-slate-400 text-sm mt-1">I'll get back to you as soon as possible.</p>
+                                </div>
+
+                                <!-- Error Message (hidden by default) -->
+                                <div id="contact-error"
+                                    class="hidden mt-6 p-4 bg-red-500/10 border border-red-500/30 rounded-xl text-center">
+                                    <i data-lucide="alert-circle" class="w-8 h-8 text-red-400 mx-auto mb-2"></i>
+                                    <p class="text-red-400 font-semibold">Something went wrong.</p>
+                                    <p class="text-slate-400 text-sm mt-1">Please try again or email me directly.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right: Contact Info (2 cols) -->
+                        <div class="lg:col-span-2 space-y-4">
+                            <!-- Email Card -->
+                            <a href="mailto:Diyarnzar11@gmail.com"
+                                class="glass-card rounded-2xl p-5 hover-glow group flex items-center gap-4">
+                                <div
+                                    class="w-12 h-12 bg-gradient-to-br from-cyan-500/20 to-blue-500/20 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform flex-shrink-0">
+                                    <i data-lucide="mail" class="w-6 h-6 text-cyan-400"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-white font-semibold text-sm">Email</h3>
+                                    <p
+                                        class="text-slate-400 group-hover:text-cyan-400 transition-colors text-sm break-all">
+                                        Diyarnzar11@gmail.com</p>
+                                </div>
+                            </a>
+
+                            <!-- Phone Card -->
+                            <a href="tel:+9647503430171"
+                                class="glass-card rounded-2xl p-5 hover-glow group flex items-center gap-4">
+                                <div
+                                    class="w-12 h-12 bg-gradient-to-br from-green-500/20 to-emerald-500/20 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform flex-shrink-0">
+                                    <i data-lucide="phone" class="w-6 h-6 text-green-400"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-white font-semibold text-sm">Phone</h3>
+                                    <p class="text-slate-400 group-hover:text-green-400 transition-colors text-sm">+964
+                                        750 343 0171</p>
+                                </div>
+                            </a>
+
+                            <!-- Instagram Card -->
+                            <a href="https://instagram.com/diyar.nzar.9" target="_blank" rel="noopener noreferrer"
+                                class="glass-card rounded-2xl p-5 hover-glow group flex items-center gap-4">
+                                <div
+                                    class="w-12 h-12 bg-gradient-to-br from-pink-500/20 to-purple-500/20 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform flex-shrink-0">
+                                    <i data-lucide="instagram" class="w-6 h-6 text-pink-400"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-white font-semibold text-sm">Instagram</h3>
+                                    <p class="text-slate-400 group-hover:text-pink-400 transition-colors text-sm">
+                                        @diyar.nzar.9</p>
+                                </div>
+                            </a>
+
+                            <!-- Location Card -->
+                            <div class="glass-card rounded-2xl p-5 hover-glow group flex items-center gap-4">
+                                <div
+                                    class="w-12 h-12 bg-gradient-to-br from-orange-500/20 to-red-500/20 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform flex-shrink-0">
+                                    <i data-lucide="map-pin" class="w-6 h-6 text-orange-400"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-white font-semibold text-sm">Location</h3>
+                                    <p class="text-slate-400 text-sm">Soran, Hawler, Kurdistan</p>
+                                </div>
+                            </div>
+
+                            <!-- Social Icons -->
+                            <div class="glass-card rounded-2xl p-5 hover-glow">
+                                <h3 class="text-white font-semibold text-sm mb-3">Follow Me</h3>
+                                <div class="flex gap-3">
+                                    <a href="https://github.com/DiyarNzar" target="_blank" rel="noopener noreferrer"
+                                        class="w-10 h-10 glass-card rounded-lg flex items-center justify-center hover:bg-slate-800/60 hover:border-cyan-500/30 transition-all group/s"
+                                        title="GitHub" aria-label="Visit GitHub Profile">
+                                        <svg class="w-4 h-4 text-slate-400 group-hover/s:text-cyan-400 transition-colors"
+                                            fill="currentColor" viewBox="0 0 24 24">
+                                            <path fill-rule="evenodd"
+                                                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                                                clip-rule="evenodd" />
+                                        </svg>
+                                    </a>
+                                    <!-- TODO: Replace with your actual LinkedIn profile URL -->
+                                    <a href="https://linkedin.com/in/diyar-nzar" target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="w-10 h-10 glass-card rounded-lg flex items-center justify-center hover:bg-slate-800/60 hover:border-blue-500/30 transition-all group/s"
+                                        title="LinkedIn" aria-label="Visit LinkedIn Profile">
+                                        <svg class="w-4 h-4 text-slate-400 group-hover/s:text-blue-400 transition-colors"
+                                            fill="currentColor" viewBox="0 0 24 24">
+                                            <path
+                                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                                        </svg>
+                                    </a>
+                                    <a href="mailto:Diyarnzar11@gmail.com"
+                                        class="w-10 h-10 glass-card rounded-lg flex items-center justify-center hover:bg-slate-800/60 hover:border-cyan-500/30 transition-all group/s"
+                                        title="Email" aria-label="Send Email">
+                                        <i data-lucide="mail"
+                                            class="w-4 h-4 text-slate-400 group-hover/s:text-cyan-400 transition-colors"></i>
+                                    </a>
+                                    <a href="tel:+9647503430171"
+                                        class="w-10 h-10 glass-card rounded-lg flex items-center justify-center hover:bg-slate-800/60 hover:border-green-500/30 transition-all group/s"
+                                        title="Phone" aria-label="Call Phone">
+                                        <i data-lucide="phone"
+                                            class="w-4 h-4 text-slate-400 group-hover/s:text-green-400 transition-colors"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-slate-800/50 glass-strong">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Footer Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <!-- Brand -->
+                <div>
+                    <span class="text-2xl font-bold gradient-text">Diyar Nzar</span>
+                    <p class="text-slate-400 text-sm mt-3 max-w-xs">ISE Student & IT Specialist building real-world
+                        solutions from Kurdistan.</p>
+                    <div class="flex items-center gap-2 mt-4 text-slate-500 text-sm">
+                        <i data-lucide="map-pin" class="w-4 h-4 text-cyan-400"></i>
+                        <span>Soran, Hawler, Kurdistan</span>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+                    <nav class="grid grid-cols-2 gap-2">
+                        <a href="#home" class="text-slate-400 hover:text-cyan-400 text-sm transition-colors">Home</a>
+                        <a href="#about" class="text-slate-400 hover:text-cyan-400 text-sm transition-colors">About</a>
+                        <a href="#skills"
+                            class="text-slate-400 hover:text-cyan-400 text-sm transition-colors">Skills</a>
+                        <a href="#projects"
+                            class="text-slate-400 hover:text-cyan-400 text-sm transition-colors">Projects</a>
+                        <a href="#qr-tool" class="text-slate-400 hover:text-cyan-400 text-sm transition-colors">QR
+                            Tool</a>
+                        <a href="#contact"
+                            class="text-slate-400 hover:text-cyan-400 text-sm transition-colors">Contact</a>
+                    </nav>
+                </div>
+
+                <!-- Connect -->
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Connect</h4>
+                    <div class="flex gap-3">
+                        <a href="https://github.com/DiyarNzar" target="_blank" rel="noopener noreferrer"
+                            class="w-10 h-10 glass-card rounded-lg flex items-center justify-center hover:bg-slate-800/60 hover:border-cyan-500/30 transition-all group"
+                            title="GitHub">
+                            <svg class="w-4 h-4 text-slate-400 group-hover:text-cyan-400 transition-colors"
+                                fill="currentColor" viewBox="0 0 24 24">
+                                <path fill-rule="evenodd"
+                                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                        </a>
+                        <!-- TODO: Replace with your actual LinkedIn profile URL -->
+                        <a href="https://linkedin.com/in/diyar-nzar" target="_blank" rel="noopener noreferrer"
+                            class="w-10 h-10 glass-card rounded-lg flex items-center justify-center hover:bg-slate-800/60 hover:border-blue-500/30 transition-all group"
+                            title="LinkedIn">
+                            <svg class="w-4 h-4 text-slate-400 group-hover:text-blue-400 transition-colors"
+                                fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                            </svg>
+                        </a>
+                        <a href="mailto:Diyarnzar11@gmail.com"
+                            class="w-10 h-10 glass-card rounded-lg flex items-center justify-center hover:bg-slate-800/60 hover:border-cyan-500/30 transition-all group"
+                            title="Email">
+                            <i data-lucide="mail"
+                                class="w-4 h-4 text-slate-400 group-hover:text-cyan-400 transition-colors"></i>
+                        </a>
+                        <a href="https://instagram.com/diyar.nzar.9" target="_blank" rel="noopener noreferrer"
+                            class="w-10 h-10 glass-card rounded-lg flex items-center justify-center hover:bg-slate-800/60 hover:border-pink-500/30 transition-all group"
+                            title="Instagram">
+                            <i data-lucide="instagram"
+                                class="w-4 h-4 text-slate-400 group-hover:text-pink-400 transition-colors"></i>
+                        </a>
+                    </div>
+                    <a href="./Diyar_Nzar_CV.html" target="_blank"
+                        class="inline-flex items-center gap-2 mt-4 text-sm text-slate-400 hover:text-emerald-400 transition-colors">
+                        <i data-lucide="file-down" class="w-4 h-4"></i> Download CV
+                    </a>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="pt-8 border-t border-slate-800/50 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p class="text-slate-500 text-sm">© 2026 Diyar Nzar. All rights reserved.</p>
+                <p class="text-slate-500 text-sm flex items-center gap-1">Built with <i data-lucide="heart"
+                        class="w-3.5 h-3.5 text-red-500"></i> by Diyar Nzar</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = mobileBtn.querySelector('i');
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.setAttribute('data-lucide', 'menu');
+            } else {
+                icon.setAttribute('data-lucide', 'x');
+            }
+            lucide.createIcons();
+        });
+
+        // Close mobile menu on link click
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileBtn.querySelector('i').setAttribute('data-lucide', 'menu');
+                lucide.createIcons();
+            });
+        });
+
+        // Scroll Animations
+        const fadeElements = document.querySelectorAll('.fade-up');
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const fadeObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    fadeObserver.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        fadeElements.forEach(el => fadeObserver.observe(el));
+
+        // Active Navigation
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Hero Role Typing Animation
+        const roles = ["Student", "IT Specialist", "Developer", "Problem Solver"];
+        let roleIndex = 0;
+        const roleElement = document.querySelector('.hero-role');
+
+        if (roleElement) {
+            setInterval(() => {
+                roleElement.style.opacity = '0';
+                setTimeout(() => {
+                    roleIndex = (roleIndex + 1) % roles.length;
+                    roleElement.textContent = roles[roleIndex];
+                    roleElement.style.opacity = '1';
+                }, 300);
+            }, 3000);
+        }
+
+        // Theme Toggle Functionality
+        function updateThemeIcons(isLight) {
+            // Desktop icons
+            const sunIcon = document.getElementById('sun-icon');
+            const moonIcon = document.getElementById('moon-icon');
+            // Mobile icons
+            const sunIconMobile = document.getElementById('sun-icon-mobile');
+            const moonIconMobile = document.getElementById('moon-icon-mobile');
+
+            if (isLight) {
+                // Show sun, hide moon (we're in light mode, clicking will go to dark)
+                sunIcon?.classList.remove('hidden');
+                moonIcon?.classList.add('hidden');
+                sunIconMobile?.classList.remove('hidden');
+                moonIconMobile?.classList.add('hidden');
+            } else {
+                // Show moon, hide sun (we're in dark mode, clicking will go to light)
+                sunIcon?.classList.add('hidden');
+                moonIcon?.classList.remove('hidden');
+                sunIconMobile?.classList.add('hidden');
+                moonIconMobile?.classList.remove('hidden');
+            }
+        }
+
+        function toggleTheme() {
+            document.body.classList.toggle('light');
+            const isLight = document.body.classList.contains('light');
+            localStorage.setItem('theme', isLight ? 'light' : 'dark');
+            updateThemeIcons(isLight);
+        }
+
+        // Initialize theme from localStorage
+        (function initTheme() {
+            const storedTheme = localStorage.getItem('theme');
+            if (storedTheme === 'light') {
+                document.body.classList.add('light');
+                updateThemeIcons(true);
+            } else {
+                updateThemeIcons(false);
+            }
+        })();
+
+        // Attach event listeners to theme toggle buttons
+        document.getElementById('theme-toggle')?.addEventListener('click', toggleTheme);
+        document.getElementById('theme-toggle-mobile')?.addEventListener('click', toggleTheme);
+
+        // ─── Contact Form Handler ────────────────────────────────
+        (function initContactForm() {
+            const form = document.getElementById('contact-form');
+            if (!form) return;
+
+            const submitBtn = document.getElementById('contact-submit');
+            const submitText = document.getElementById('submit-text');
+            const successEl = document.getElementById('contact-success');
+            const errorEl = document.getElementById('contact-error');
+
+            form.addEventListener('submit', async (e) => {
+                e.preventDefault();
+
+                // Client-side validation
+                const name = form.querySelector('#contact-name');
+                const email = form.querySelector('#contact-email');
+                const message = form.querySelector('#contact-message');
+
+                if (!name.value.trim() || !email.value.trim() || !message.value.trim()) {
+                    // Highlight empty required fields
+                    [name, email, message].forEach(field => {
+                        if (!field.value.trim()) {
+                            field.classList.add('border-red-500/50');
+                            setTimeout(() => field.classList.remove('border-red-500/50'), 3000);
+                        }
+                    });
+                    return;
+                }
+
+                // Email format check
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!emailRegex.test(email.value)) {
+                    email.classList.add('border-red-500/50');
+                    setTimeout(() => email.classList.remove('border-red-500/50'), 3000);
+                    return;
+                }
+
+                // Show loading state
+                submitBtn.disabled = true;
+                submitText.textContent = 'Sending...';
+                successEl.classList.add('hidden');
+                errorEl.classList.add('hidden');
+
+                try {
+                    const res = await fetch(form.action, {
+                        method: 'POST',
+                        body: new FormData(form),
+                        headers: { 'Accept': 'application/json' }
+                    });
+
+                    if (res.ok) {
+                        form.reset();
+                        successEl.classList.remove('hidden');
+                        form.classList.add('hidden');
+                        lucide.createIcons();
+                    } else {
+                        throw new Error('Server error');
+                    }
+                } catch (err) {
+                    errorEl.classList.remove('hidden');
+                    lucide.createIcons();
+                } finally {
+                    submitBtn.disabled = false;
+                    submitText.textContent = 'Send Message';
+                }
+            });
+        })();
+
+        // ─── QR Code Generator Logic ───────────────────────────────
+        (function initQRTool() {
+            let qrInstance = null;
+            let activeTab = 'url';
+            let ecLevel = 'M';
+            let debounceTimer = null;
+
+            const EC_MAP = { L: 0, M: 1, Q: 2, H: 3 }; // QRErrorCorrectLevel
+
+            // Tab switching
+            document.querySelectorAll('.qr-tab').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    document.querySelectorAll('.qr-tab').forEach(t => {
+                        t.classList.remove('active');
+                        t.classList.remove('bg-violet-500/20', 'text-violet-400', 'border', 'border-violet-500/30');
+                        t.classList.add('bg-slate-800/50', 'text-slate-400');
+                        t.setAttribute('aria-selected', 'false');
+                    });
+                    btn.classList.add('active', 'bg-violet-500/20', 'text-violet-400', 'border', 'border-violet-500/30');
+                    btn.classList.remove('bg-slate-800/50', 'text-slate-400');
+                    btn.setAttribute('aria-selected', 'true');
+
+                    activeTab = btn.dataset.tab;
+                    document.querySelectorAll('.qr-form').forEach(f => f.classList.add('hidden'));
+                    document.getElementById('qr-form-' + activeTab)?.classList.remove('hidden');
+                    scheduleUpdate();
+                });
+            });
+
+            // Initialize first tab styling
+            const firstTab = document.querySelector('.qr-tab[data-tab="url"]');
+            if (firstTab) {
+                firstTab.classList.add('bg-violet-500/20', 'text-violet-400', 'border', 'border-violet-500/30');
+                firstTab.classList.remove('bg-slate-800/50', 'text-slate-400');
+            }
+
+            // Error correction buttons
+            document.querySelectorAll('.qr-ec-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    document.querySelectorAll('.qr-ec-btn').forEach(b => {
+                        b.classList.remove('active', 'bg-violet-500/20', 'text-violet-400', 'border', 'border-violet-500/30');
+                        b.classList.add('bg-slate-800/50', 'text-slate-400');
+                    });
+                    btn.classList.add('active', 'bg-violet-500/20', 'text-violet-400', 'border', 'border-violet-500/30');
+                    btn.classList.remove('bg-slate-800/50', 'text-slate-400');
+                    ecLevel = btn.dataset.level;
+                    scheduleUpdate();
+                });
+            });
+
+            // Color pickers
+            const fgColor = document.getElementById('qr-fg-color');
+            const bgColor = document.getElementById('qr-bg-color');
+            const fgHex = document.getElementById('qr-fg-hex');
+            const bgHex = document.getElementById('qr-bg-hex');
+            fgColor?.addEventListener('input', () => { fgHex.textContent = fgColor.value; scheduleUpdate(); });
+            bgColor?.addEventListener('input', () => { bgHex.textContent = bgColor.value; scheduleUpdate(); });
+
+            // Size slider
+            const sizeSlider = document.getElementById('qr-size');
+            const sizeLabel = document.getElementById('qr-size-label');
+            sizeSlider?.addEventListener('input', () => { sizeLabel.textContent = sizeSlider.value; scheduleUpdate(); });
+
+            // Input listeners
+            ['qr-url-input', 'qr-text-input', 'qr-wifi-ssid', 'qr-wifi-pass', 'qr-wifi-security',
+                'qr-vcard-fname', 'qr-vcard-lname', 'qr-vcard-phone', 'qr-vcard-email', 'qr-vcard-org']
+                .forEach(id => {
+                    const el = document.getElementById(id);
+                    if (el) el.addEventListener('input', () => scheduleUpdate());
+                });
+
+            function getQRData() {
+                switch (activeTab) {
+                    case 'url': {
+                        const v = document.getElementById('qr-url-input')?.value.trim();
+                        if (!v) return '';
+                        return v.match(/^https?:\/\//i) ? v : 'https://' + v;
+                    }
+                    case 'text':
+                        return document.getElementById('qr-text-input')?.value || '';
+                    case 'wifi': {
+                        const ssid = document.getElementById('qr-wifi-ssid')?.value.trim();
+                        const pass = document.getElementById('qr-wifi-pass')?.value;
+                        const sec = document.getElementById('qr-wifi-security')?.value || 'WPA';
+                        if (!ssid) return '';
+                        return `WIFI:S:${ssid};T:${sec};P:${pass || ''};;`;
+                    }
+                    case 'vcard': {
+                        const fn = document.getElementById('qr-vcard-fname')?.value.trim();
+                        const ln = document.getElementById('qr-vcard-lname')?.value.trim();
+                        const ph = document.getElementById('qr-vcard-phone')?.value.trim();
+                        const em = document.getElementById('qr-vcard-email')?.value.trim();
+                        const org = document.getElementById('qr-vcard-org')?.value.trim();
+                        if (!fn && !ln) return '';
+                        let vcard = 'BEGIN:VCARD\nVERSION:3.0';
+                        vcard += `\nN:${ln || ''};${fn || ''}`;
+                        vcard += `\nFN:${[fn, ln].filter(Boolean).join(' ')}`;
+                        if (ph) vcard += `\nTEL:${ph}`;
+                        if (em) vcard += `\nEMAIL:${em}`;
+                        if (org) vcard += `\nORG:${org}`;
+                        vcard += '\nEND:VCARD';
+                        return vcard;
+                    }
+                    default: return '';
+                }
+            }
+
+            function scheduleUpdate() {
+                clearTimeout(debounceTimer);
+                debounceTimer = setTimeout(updateQR, 300);
+            }
+
+            function updateQR() {
+                const data = getQRData();
+                const preview = document.getElementById('qr-preview');
+                const dataDisplay = document.getElementById('qr-data-display');
+                const dataText = document.getElementById('qr-data-text');
+                const dlBtn = document.getElementById('qr-download-btn');
+                const cpBtn = document.getElementById('qr-copy-btn');
+
+                if (!data) {
+                    preview.innerHTML = '<div class="text-center py-8"><i data-lucide="qr-code" class="w-16 h-16 text-slate-300 mx-auto mb-3"></i><p class="text-slate-400 text-sm font-medium">Enter data to generate</p></div>';
+                    lucide.createIcons();
+                    dataDisplay?.classList.add('hidden');
+                    dlBtn.disabled = true;
+                    cpBtn.disabled = true;
+                    qrInstance = null;
+                    return;
+                }
+
+                const size = parseInt(sizeSlider?.value || '256');
+                preview.innerHTML = '';
+                try {
+                    qrInstance = new QRCode(preview, {
+                        text: data,
+                        width: size,
+                        height: size,
+                        colorDark: fgColor?.value || '#8b5cf6',
+                        colorLight: bgColor?.value || '#ffffff',
+                        correctLevel: QRCode.CorrectLevel[ecLevel] ?? QRCode.CorrectLevel.M,
+                    });
+                } catch (e) {
+                    preview.innerHTML = '<p class="text-red-400 text-sm p-4">Error generating QR code. Try shorter data or higher error correction.</p>';
+                    return;
+                }
+
+                dataDisplay?.classList.remove('hidden');
+                if (dataText) dataText.textContent = data;
+                dlBtn.disabled = false;
+                cpBtn.disabled = false;
+            }
+
+            // Download PNG
+            document.getElementById('qr-download-btn')?.addEventListener('click', () => {
+                const canvas = document.querySelector('#qr-preview canvas');
+                if (!canvas) return;
+                const link = document.createElement('a');
+                link.download = `qr-code-${activeTab}-${Date.now()}.png`;
+                link.href = canvas.toDataURL('image/png');
+                link.click();
+            });
+
+            // Copy data
+            document.getElementById('qr-copy-btn')?.addEventListener('click', () => {
+                const data = getQRData();
+                if (!data) return;
+                navigator.clipboard.writeText(data).then(() => {
+                    const btn = document.getElementById('qr-copy-btn');
+                    const span = btn?.querySelector('span');
+                    if (span) {
+                        const orig = span.textContent;
+                        span.textContent = 'Copied!';
+                        btn.classList.add('text-emerald-400');
+                        setTimeout(() => { span.textContent = orig; btn.classList.remove('text-emerald-400'); }, 2000);
+                    }
+                });
+            });
+        })();
+
+        // Re-init Lucide after QR section is added
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

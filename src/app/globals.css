@@ -1,0 +1,834 @@
+/* ═══════════════════════════════════════════════
+   Diyar Nzar Portfolio — Global Styles
+   Tailwind CSS v4 + Custom Design Tokens
+   ═══════════════════════════════════════════════ */
+
+@import "tailwindcss";
+
+/* ── Dark Mode: class strategy on <html> ── */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ── Design Tokens ── */
+@theme {
+    --font-sans: var(--font-sans), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, 'SF Mono', Menlo, monospace;
+}
+
+/* ── Base ── */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050505;
+    color: #a3a3a3;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 400ms ease, color 400ms ease;
+}
+
+::selection {
+    background: rgba(34, 211, 238, 0.2);
+    color: #fff;
+}
+
+/* ── Custom Scrollbar ── */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(to bottom, #06b6d4, #3b82f6);
+    border-radius: 3px;
+}
+
+/* ── Focus Visible (A11y) ── */
+*:focus-visible {
+    outline: 2px solid #22d3ee;
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+/* ── Skip to Content (A11y) ── */
+.skip-to-content {
+    position: absolute;
+    top: -100%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+    padding: 0.75rem 1.5rem;
+    background: #22d3ee;
+    color: #000;
+    font-weight: 700;
+    border-radius: 0 0 0.75rem 0.75rem;
+    transition: top 0.2s ease;
+    text-decoration: none;
+}
+
+.skip-to-content:focus {
+    top: 0;
+}
+
+/* ── Gradient Text ── */
+.gradient-text {
+    background: linear-gradient(135deg, #22d3ee 0%, #3b82f6 50%, #8b5cf6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ── Noise Texture Overlay ── */
+.noise::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+    opacity: 0.015;
+    pointer-events: none;
+    border-radius: inherit;
+    z-index: 0;
+}
+
+/* ── Glass Cards ── */
+.glass-card {
+    background: rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glass-nav {
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* ── Background Blobs ── */
+.blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.35;
+    animation: blob-float 10s ease-in-out infinite;
+}
+
+.blob-1 {
+    width: 600px;
+    height: 600px;
+    background: linear-gradient(135deg, rgba(6, 182, 212, 0.35), rgba(59, 130, 246, 0.25));
+    top: -200px;
+    left: -200px;
+}
+
+.blob-2 {
+    width: 500px;
+    height: 500px;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.25), rgba(139, 92, 246, 0.18));
+    bottom: -150px;
+    right: -150px;
+    animation-delay: 2s;
+}
+
+.blob-3 {
+    width: 400px;
+    height: 400px;
+    background: linear-gradient(135deg, rgba(6, 182, 212, 0.15), rgba(34, 211, 238, 0.15));
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation-delay: 4s;
+}
+
+@keyframes blob-float {
+
+    0%,
+    100% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    33% {
+        transform: translate(30px, -30px) scale(1.05);
+    }
+
+    66% {
+        transform: translate(-20px, 20px) scale(0.95);
+    }
+}
+
+/* ── Terminal Cursor ── */
+.terminal-cursor {
+    display: inline-block;
+    width: 8px;
+    height: 18px;
+    background: #22d3ee;
+    animation: cursor-blink 1s step-end infinite;
+    margin-left: 2px;
+    vertical-align: text-bottom;
+}
+
+@keyframes cursor-blink {
+
+    0%,
+    50% {
+        opacity: 1;
+    }
+
+    51%,
+    100% {
+        opacity: 0;
+    }
+}
+
+/* ── Light Mode ── */
+body.light {
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    color: #334155;
+}
+
+body.light .glass-card {
+    background: rgba(255, 255, 255, 0.6);
+    border-color: rgba(0, 0, 0, 0.08);
+}
+
+body.light .glass-nav {
+    background: rgba(255, 255, 255, 0.7);
+    border-color: rgba(0, 0, 0, 0.08);
+}
+
+body.light .blob {
+    opacity: 0.2;
+}
+
+body.light ::-webkit-scrollbar-track {
+    background: #e2e8f0;
+}
+
+/* Light mode text overrides */
+body.light h1,
+body.light h2,
+body.light h3,
+body.light h4 {
+    color: #0f172a;
+}
+
+/* Light mode gradient text — deeper colors for contrast */
+body.light .gradient-text {
+    background: linear-gradient(135deg, #0284c7 0%, #4f46e5 50%, #7c3aed 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ── Spatial Theme Toggle ── */
+.theme-toggle-pill {
+    cursor: pointer;
+    transition: transform 200ms ease;
+}
+
+.theme-toggle-pill:hover {
+    transform: scale(1.08);
+}
+
+.theme-toggle-pill:active {
+    transform: scale(0.95);
+}
+
+/* Light-mode glassmorphism adjustment */
+body.light .theme-toggle-pill span {
+    border-color: rgba(0, 0, 0, 0.1);
+    background: rgba(255, 255, 255, 0.45);
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.6),
+        0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+body.light .theme-toggle-pill svg {
+    color: #f59e0b;
+}
+
+/* ── View Transitions API — Circular Reveal ──
+   CSS custom properties --vt-x, --vt-y, --vt-radius are injected
+   on <html> by ThemeToggle.tsx from the click event coordinates.
+   ─────────────────────────────────────────────── */
+
+/* Disable the browser's default crossfade */
+::view-transition-old(root),
+::view-transition-new(root) {
+    animation: none;
+    mix-blend-mode: normal;
+}
+
+/* When .vt-circle-expanding is active, apply clip-path circle */
+.vt-circle-expanding::view-transition-new(root) {
+    z-index: 1;
+    animation: vt-circle-grow 400ms ease-out both;
+}
+
+.vt-circle-expanding::view-transition-old(root) {
+    z-index: 0;
+}
+
+@keyframes vt-circle-grow {
+    from {
+        clip-path: circle(0px at var(--vt-x) var(--vt-y));
+    }
+
+    to {
+        clip-path: circle(var(--vt-radius) at var(--vt-x) var(--vt-y));
+    }
+}
+
+/* Reduced-motion: no circular wipe, instant swap */
+@media (prefers-reduced-motion: reduce) {
+
+    ::view-transition-old(root),
+    ::view-transition-new(root) {
+        animation: none !important;
+        clip-path: none !important;
+    }
+}
+
+/* ═══════════════════════════════════════════
+   Hacker Mode — Easter Egg Theme
+   Activated via terminal commands
+   ═══════════════════════════════════════════ */
+
+body.hacker-theme {
+    background: #020a02;
+    color: #00ff41;
+    font-family: var(--font-mono);
+}
+
+/* CRT Scanline Overlay */
+body.hacker-theme::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: 9998;
+    pointer-events: none;
+    background: repeating-linear-gradient(0deg,
+            transparent,
+            transparent 2px,
+            rgba(0, 255, 65, 0.03) 2px,
+            rgba(0, 255, 65, 0.03) 4px);
+}
+
+/* Override blobs to green */
+body.hacker-theme .blob-1,
+body.hacker-theme .blob-2,
+body.hacker-theme .blob-3 {
+    background: radial-gradient(circle, rgba(0, 255, 65, 0.15), transparent 70%) !important;
+}
+
+/* Green gradient text override */
+body.hacker-theme .gradient-text {
+    background: linear-gradient(135deg, #00ff41 0%, #39ff14 50%, #00ff41 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    filter: drop-shadow(0 0 8px rgba(0, 255, 65, 0.5));
+}
+
+/* All headings glow green */
+body.hacker-theme h1,
+body.hacker-theme h2,
+body.hacker-theme h3,
+body.hacker-theme h4 {
+    color: #00ff41;
+    text-shadow: 0 0 10px rgba(0, 255, 65, 0.4);
+}
+
+/* Body text in green tones */
+body.hacker-theme p,
+body.hacker-theme span,
+body.hacker-theme li,
+body.hacker-theme a {
+    color: #33ff66;
+}
+
+/* Glass cards → dark hacker style */
+body.hacker-theme .glass-card {
+    background: rgba(0, 255, 65, 0.03);
+    border-color: rgba(0, 255, 65, 0.15);
+    box-shadow: 0 0 15px rgba(0, 255, 65, 0.05);
+}
+
+body.hacker-theme .glass-nav {
+    background: rgba(0, 10, 0, 0.85);
+    border-color: rgba(0, 255, 65, 0.12);
+}
+
+/* Scrollbar green */
+body.hacker-theme ::-webkit-scrollbar-thumb {
+    background: linear-gradient(to bottom, #00ff41, #39ff14);
+}
+
+body.hacker-theme ::-webkit-scrollbar-track {
+    background: #010a01;
+}
+
+/* Selection green */
+body.hacker-theme ::selection {
+    background: rgba(0, 255, 65, 0.3);
+    color: #fff;
+}
+
+/* Focus visible green */
+body.hacker-theme *:focus-visible {
+    outline-color: #00ff41;
+}
+
+/* Terminal cursor green */
+body.hacker-theme .terminal-cursor {
+    background: #00ff41;
+    box-shadow: 0 0 8px rgba(0, 255, 65, 0.6);
+}
+
+/* Hacker glow pulse for security tile */
+@keyframes hacker-pulse {
+
+    0%,
+    100% {
+        box-shadow: 0 0 5px rgba(0, 255, 65, 0.3), inset 0 0 5px rgba(0, 255, 65, 0.05);
+    }
+
+    50% {
+        box-shadow: 0 0 20px rgba(0, 255, 65, 0.6), inset 0 0 10px rgba(0, 255, 65, 0.1);
+    }
+}
+
+body.hacker-theme .hacker-security-pulse {
+    animation: hacker-pulse 2s ease-in-out infinite;
+    border-color: rgba(0, 255, 65, 0.4) !important;
+}
+
+/* Hacker glitch text effect */
+@keyframes hacker-glitch {
+
+    0%,
+    90%,
+    100% {
+        opacity: 1;
+        transform: translate(0);
+    }
+
+    92% {
+        opacity: 0.8;
+        transform: translate(-2px, 1px);
+    }
+
+    94% {
+        opacity: 0.9;
+        transform: translate(1px, -1px);
+    }
+
+    96% {
+        opacity: 0.7;
+        transform: translate(2px, 0);
+    }
+
+    98% {
+        opacity: 1;
+        transform: translate(-1px, 1px);
+    }
+}
+
+body.hacker-theme .hacker-glitch {
+    animation: hacker-glitch 4s ease-in-out infinite;
+}
+
+/* Profile image green tint */
+body.hacker-theme .hacker-img-green {
+    filter: saturate(0) brightness(0.8) sepia(1) hue-rotate(80deg) saturate(4);
+}
+
+/* Classified project card reveal */
+body.hacker-theme .classified-card {
+    border-color: rgba(0, 255, 65, 0.3);
+    box-shadow: 0 0 20px rgba(0, 255, 65, 0.1), inset 0 0 30px rgba(0, 255, 65, 0.02);
+}
+
+/* Reduced motion — disable hacker animations */
+@media (prefers-reduced-motion: reduce) {
+    body.hacker-theme::after {
+        display: none;
+    }
+
+    body.hacker-theme .hacker-security-pulse {
+        animation: none;
+    }
+
+    body.hacker-theme .hacker-glitch {
+        animation: none;
+    }
+}
+
+/* ═══════════════════════════════════════════
+   IT Support Crash Simulator — Easter Egg
+   ═══════════════════════════════════════════ */
+
+/* Shake animation during 'crashing' state */
+@keyframes crash-shake {
+
+    0%,
+    100% {
+        transform: translate3d(0, 0, 0) rotate(0deg);
+    }
+
+    10% {
+        transform: translate3d(-8px, -4px, 0) rotate(-0.5deg);
+    }
+
+    20% {
+        transform: translate3d(6px, 8px, 0) rotate(0.5deg);
+    }
+
+    30% {
+        transform: translate3d(-10px, 2px, 0) rotate(-0.7deg);
+    }
+
+    40% {
+        transform: translate3d(8px, -6px, 0) rotate(0.3deg);
+    }
+
+    50% {
+        transform: translate3d(-4px, 10px, 0) rotate(-0.4deg);
+    }
+
+    60% {
+        transform: translate3d(10px, -2px, 0) rotate(0.6deg);
+    }
+
+    70% {
+        transform: translate3d(-6px, 4px, 0) rotate(-0.3deg);
+    }
+
+    80% {
+        transform: translate3d(4px, -8px, 0) rotate(0.5deg);
+    }
+
+    90% {
+        transform: translate3d(-8px, 6px, 0) rotate(-0.6deg);
+    }
+}
+
+.crash-shaking {
+    animation: crash-shake 0.15s linear infinite;
+    will-change: transform;
+}
+
+/* Visual distortion during crashing */
+.crash-distort {
+    filter: grayscale(0.6) hue-rotate(180deg) brightness(0.7);
+    transition: filter 0.3s ease;
+}
+
+/* Reboot fade-in */
+@keyframes crash-reboot-fadein {
+    from {
+        opacity: 0;
+        filter: brightness(2);
+    }
+
+    to {
+        opacity: 1;
+        filter: brightness(1);
+    }
+}
+
+.crash-rebooting {
+    animation: crash-reboot-fadein 1.5s ease-out both;
+}
+
+/* BSOD terminal scrollbar */
+.crash-terminal::-webkit-scrollbar {
+    width: 4px;
+}
+
+.crash-terminal::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.crash-terminal::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 2px;
+}
+
+/* Reduced motion — disable crash animations */
+@media (prefers-reduced-motion: reduce) {
+    .crash-shaking {
+        animation: none !important;
+    }
+
+    .crash-distort {
+        filter: grayscale(0.4);
+    }
+
+    .crash-rebooting {
+        animation: none !important;
+        opacity: 1;
+    }
+}
+
+/* ═══════════════════════════════════════════
+   System Vitals — ECG Monitor Widget
+   ═══════════════════════════════════════════ */
+
+@keyframes ecg-blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.3;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ecg-blink {
+        animation: none !important;
+    }
+}
+
+/* ═══════════════════════════════════════════
+   Subconscious Engine — Hidden AI Chat
+   ═══════════════════════════════════════════ */
+
+.subchat-scroll::-webkit-scrollbar {
+    width: 3px;
+}
+
+.subchat-scroll::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.subchat-scroll::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 2px;
+}
+
+/* ═══════════════════════════════════════════════
+   Kurdish Pride Theme — .kurdish-theme body class
+   Background: Kurdish flag (Red → Sun → Green)
+   muted for premium dark UI readability.
+   ═══════════════════════════════════════════════ */
+
+body.kurdish-theme {
+    background:
+        /* Red band — top */
+        linear-gradient(180deg,
+            rgba(220, 38, 38, 0.15) 0%,
+            rgba(220, 38, 38, 0.05) 28%,
+            transparent 35%
+        ),
+        /* Green band — bottom */
+        linear-gradient(0deg,
+            rgba(34, 197, 94, 0.15) 0%,
+            rgba(34, 197, 94, 0.05) 28%,
+            transparent 35%
+        ),
+        /* Base dark */
+        linear-gradient(180deg, #0a0606 0%, #080a06 100%) !important;
+    background-attachment: fixed !important;
+}
+
+/* Golden sun — centred radial glow (flag's sun emblem) */
+body.kurdish-theme::before {
+    content: '';
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 700px;
+    height: 700px;
+    background: radial-gradient(circle, rgba(250, 204, 21, 0.10) 0%, rgba(250, 204, 21, 0.04) 35%, transparent 65%);
+    pointer-events: none;
+    z-index: 0;
+    border-radius: 50%;
+}
+
+/* Blobs → flag-matching colours */
+body.kurdish-theme .blob-1 {
+    background: radial-gradient(circle, rgba(220, 38, 38, 0.14) 0%, transparent 60%);
+}
+
+body.kurdish-theme .blob-2 {
+    background: radial-gradient(circle, rgba(250, 204, 21, 0.10) 0%, transparent 60%);
+}
+
+body.kurdish-theme .blob-3 {
+    background: radial-gradient(circle, rgba(34, 197, 94, 0.12) 0%, transparent 60%);
+}
+
+/* Gradient text override — tri-color Kurdish flag */
+body.kurdish-theme .gradient-text {
+    background: linear-gradient(135deg, #ef4444 0%, #facc15 50%, #22c55e 100%) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+}
+
+/* Glassmorphic card border → subtle tri-color gradient */
+body.kurdish-theme .noise {
+    border-image: linear-gradient(135deg, rgba(239, 68, 68, 0.2), rgba(250, 204, 21, 0.2), rgba(34, 197, 94, 0.2)) 1 !important;
+}
+
+/* Navigation glass override */
+body.kurdish-theme .glass-nav {
+    background: rgba(8, 14, 8, 0.8) !important;
+    border-bottom-color: rgba(250, 204, 21, 0.08) !important;
+}
+
+/* Kurdish glowing text animation */
+@keyframes kurd-glow {
+    0%, 100% { text-shadow: 0 0 4px rgba(250, 204, 21, 0.3); }
+    50% { text-shadow: 0 0 12px rgba(250, 204, 21, 0.5), 0 0 24px rgba(250, 204, 21, 0.15); }
+}
+
+body.kurdish-theme h2 {
+    animation: kurd-glow 3s ease-in-out infinite;
+}
+
+/* Accent color overrides */
+body.kurdish-theme .text-teal-600,
+body.kurdish-theme .dark\:text-cyan-400 {
+    color: #facc15 !important;
+}
+
+/* Button gradients → Kurdish palette */
+body.kurdish-theme .from-cyan-500 { --tw-gradient-from: #dc2626 !important; }
+body.kurdish-theme .to-blue-500 { --tw-gradient-to: #facc15 !important; }
+body.kurdish-theme .from-cyan-400 { --tw-gradient-from: #ef4444 !important; }
+body.kurdish-theme .to-blue-400 { --tw-gradient-to: #fbbf24 !important; }
+
+/* Custom scrollbar — golden thumb */
+body.kurdish-theme ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, rgba(239, 68, 68, 0.4), rgba(250, 204, 21, 0.4), rgba(34, 197, 94, 0.4));
+}
+
+/* Focus ring override */
+body.kurdish-theme *:focus-visible {
+    outline-color: rgba(250, 204, 21, 0.6) !important;
+    box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.15) !important;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    body.kurdish-theme h2 {
+        animation: none !important;
+    }
+}
+
+/* ═══════════════════════════════════════════════
+   Clash Raid — Easter Egg Animations
+   ═══════════════════════════════════════════════ */
+
+/* Card shake on troop hit */
+@keyframes raid-shake {
+    0%, 100% { transform: translate(0, 0) rotate(0deg); }
+    15% { transform: translate(-4px, 2px) rotate(-1.5deg); }
+    30% { transform: translate(4px, -2px) rotate(1.5deg); }
+    45% { transform: translate(-3px, 1px) rotate(-1deg); }
+    60% { transform: translate(3px, -1px) rotate(1deg); }
+    75% { transform: translate(-2px, 1px) rotate(-0.5deg); }
+}
+
+.raid-shake {
+    animation: raid-shake 0.5s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+    filter: drop-shadow(0 0 15px rgba(239, 68, 68, 0.5)) !important;
+}
+
+/* Reduced motion fallback — red border pulse */
+.raid-pulse {
+    box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.6), 0 0 20px rgba(239, 68, 68, 0.2) !important;
+    transition: box-shadow 0.3s ease !important;
+}
+
+/* Floating damage numbers */
+@keyframes raid-damage-float {
+    0% { opacity: 1; transform: translateY(0) scale(1.2); }
+    100% { opacity: 0; transform: translateY(-60px) scale(0.8); }
+}
+
+.raid-damage {
+    color: #ef4444;
+    text-shadow: 0 0 8px rgba(239, 68, 68, 0.8), 0 1px 2px rgba(0,0,0,0.8);
+    animation: raid-damage-float 0.9s ease-out forwards;
+    pointer-events: none;
+}
+
+/* Red smoke overlay during raid */
+body.clash-raiding::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 100%, rgba(239, 68, 68, 0.06) 0%, transparent 60%);
+    pointer-events: none;
+    z-index: 9979;
+}
+
+/* Rebuild bounce — cards snap back with a satisfying spring */
+body.raid-rebuild .noise {
+    transition: transform 1.5s cubic-bezier(0.34, 1.56, 0.64, 1), filter 1s ease !important;
+    transform: translateY(0) rotate(0deg) !important;
+    filter: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .raid-shake {
+        animation: none !important;
+        filter: none !important;
+    }
+    .raid-damage {
+        animation: none !important;
+        display: none;
+    }
+}
+
+/* ═══════════════════════════════════════════════
+   Print Stylesheet — Clean resume-like layout
+   ═══════════════════════════════════════════════ */
+
+@media print {
+    body {
+        background: white !important;
+        color: black !important;
+    }
+
+    /* Hide decorative/interactive elements */
+    .glass-nav,
+    .blob,
+    .skip-to-content,
+    .ecg-widget,
+    footer button,
+    [aria-hidden="true"] {
+        display: none !important;
+    }
+
+    /* Remove animations and blur */
+    * {
+        animation: none !important;
+        transition: none !important;
+        backdrop-filter: none !important;
+        box-shadow: none !important;
+    }
+
+    /* Clean card borders */
+    .noise {
+        border: 1px solid #ddd !important;
+        background: white !important;
+    }
+
+    /* Readable links */
+    a[href^="http"]::after {
+        content: " (" attr(href) ")";
+        font-size: 0.75em;
+        color: #666;
+    }
+}

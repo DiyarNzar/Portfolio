@@ -5,7 +5,9 @@ export function proxy(req: NextRequest) {
 
   // Only protect /admin routes (not the login page)
   if (!pathname.startsWith('/admin') || pathname.startsWith('/admin/login')) {
-    return NextResponse.next();
+    const response = NextResponse.next();
+    response.headers.set('x-pathname', pathname);
+    return response;
   }
 
   // Check for session cookie (actual auth is enforced in admin layout & server actions)
@@ -19,7 +21,9 @@ export function proxy(req: NextRequest) {
     return NextResponse.redirect(loginUrl);
   }
 
-  return NextResponse.next();
+  const response = NextResponse.next();
+  response.headers.set('x-pathname', pathname);
+  return response;
 }
 
 export const config = {
